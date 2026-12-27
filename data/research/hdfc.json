@@ -1,0 +1,538 @@
+[
+  {
+    "slug": "hdfc-millennia",
+    "name": "HDFC Bank Millennia Credit Card",
+    "bank": "HDFC Bank",
+    "network": [],
+    "status": "open",
+    "joiningFee": 1000,
+    "annualFee": 1000,
+    "feeWaiver": "Renewal fee waived on ₹1 lakh spend in the year before renewal",
+    "welcomeBenefit": "1,000 CashPoints once the joining fee is paid",
+    "rewards": [
+      {
+        "category": "Amazon, BookMyShow, Cult.fit, Flipkart, Myntra, Sony LIV, Swiggy, Tata CLiQ, Uber, Zomato (non-EMI)",
+        "rate": "5% cashback as CashPoints",
+        "cap": "1,000 CashPoints per calendar month"
+      },
+      {
+        "category": "Other eligible spends",
+        "rate": "1% cashback as CashPoints",
+        "cap": "1,000 CashPoints per calendar month"
+      },
+      {
+        "category": "Quarterly milestone",
+        "rate": "₹1,000 voucher or one domestic lounge voucher on ₹1 lakh spend in a calendar quarter",
+        "cap": "One voucher per quarter"
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel",
+      "Rent",
+      "Government payments",
+      "Wallet loads",
+      "EMI transactions",
+      "Education payments through third-party apps",
+      "Online skill-based gaming",
+      "Cash advances",
+      "Card fees and charges"
+    ],
+    "pointValue": "1 CashPoint = ₹1 as statement credit; ₹0.30 for SmartBuy flights and hotels; up to ₹0.30 on the rewards catalogue",
+    "redemption": "Statement credit needs at least 500 points, is capped at 3,000 points a month and costs ₹50 plus GST per request. Points can cover up to 50% of a flight or hotel booking. Catalogue redemption costs ₹99 plus GST. Points expire after 2 years.",
+    "loungeDomestic": "No standard free visits. One lounge voucher can be taken instead of the ₹1,000 voucher after ₹1 lakh spend in a calendar quarter.",
+    "loungeInternational": null,
+    "fuelWaiver": "1% surcharge waiver on ₹400 to ₹5,000 transactions, up to ₹250 per statement cycle",
+    "forexMarkup": "3.5% plus GST",
+    "interestRate": "3.75% a month (45% a year) plus GST on revolving balances and cash advances",
+    "eligibility": "Indian nationals aged 21 to 40. Salaried: net income above ₹35,000 a month. Self-employed: ITR above ₹6 lakh a year.",
+    "otherBenefits": [
+      "10% extra discount on Swiggy Dineout with a coupon code",
+      "Up to 50 days interest-free if dues are paid in full",
+      "Zero lost-card liability after reporting"
+    ],
+    "recentChanges": [
+      {
+        "date": "2025-07-01",
+        "change": "Online skill-based gaming stopped earning rewards; 1% fee applies to gaming or wallet-load spends above ₹10,000 a month"
+      },
+      {
+        "date": "2026-05-15",
+        "change": "Markup on rupee-billed transactions abroad, or with overseas-registered merchants, set at 1.75%"
+      },
+      {
+        "date": "2026-05-15",
+        "change": "Bank confirmed no change to the Millennia cashback rate when it cut earning on many other cards"
+      }
+    ],
+    "officialUrl": "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
+    "sources": [
+      "https://www.hdfc.bank.in/credit-cards/millennia-credit-card",
+      "https://www.hdfc.bank.in/credit-cards/millennia-credit-card/fees-and-charges",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/terms-and-conditions-millennia-credit-card.pdf",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/lounge-voucher-on-millennia-credit-card.pdf",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf"
+    ],
+    "unverified": [
+      "network: not stated on the bank pages checked",
+      "loungeInternational: no benefit is listed, but the bank does not explicitly say there is none",
+      "forexMarkup: 3.5% is from an undated Millennia terms PDF on the bank site; the cell for this card is blank in the text extracted from the December 2026 MITC",
+      "Gift card and voucher purchases: the July 2026 terms say both that they earn 1% and that they do not"
+    ]
+  },
+  {
+    "slug": "hdfc-regalia-gold",
+    "name": "HDFC Bank Regalia Gold Credit Card",
+    "bank": "HDFC Bank",
+    "network": [],
+    "status": "open",
+    "joiningFee": 2500,
+    "annualFee": 2500,
+    "feeWaiver": "Renewal fee waived on ₹4 lakh retail spend in the anniversary year",
+    "welcomeBenefit": "Swiggy One and MMTBLACK Gold memberships after ₹1 lakh spend in the first 90 days",
+    "rewards": [
+      {
+        "category": "Eligible retail spends",
+        "rate": "5 Reward Points per ₹200",
+        "cap": "50,000 points per statement cycle overall"
+      },
+      {
+        "category": "Myntra, Nykaa, Reliance Digital, Marks & Spencer",
+        "rate": "5X Reward Points",
+        "cap": "5,000 accelerated points per month across all four; base points are separate"
+      },
+      {
+        "category": "Grocery",
+        "rate": "5 Reward Points per ₹200",
+        "cap": "2,000 points per month"
+      },
+      {
+        "category": "Insurance",
+        "rate": "5 Reward Points per ₹200",
+        "cap": "2,000 points per month"
+      },
+      {
+        "category": "Utilities",
+        "rate": "5 Reward Points per ₹200",
+        "cap": "2,000 points per month"
+      },
+      {
+        "category": "Telecom",
+        "rate": "5 Reward Points per ₹200",
+        "cap": "2,000 points per month"
+      },
+      {
+        "category": "Quarterly milestone",
+        "rate": "₹1,500 voucher on ₹1.5 lakh spend in a calendar quarter",
+        "cap": "One voucher per quarter"
+      },
+      {
+        "category": "Annual milestone",
+        "rate": "₹5,000 flight voucher at ₹5 lakh spend and another at ₹7.5 lakh",
+        "cap": "₹10,000 a year"
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel",
+      "Rent and property management",
+      "Government payments",
+      "Wallet loads",
+      "EasyEMI and SmartEMI",
+      "Education payments through third-party apps",
+      "Online skill-based gaming"
+    ],
+    "pointValue": "1 point = ₹0.65 on the Gold Catalogue; ₹0.50 on flights and hotels; up to 0.5 airmile; up to ₹0.35 on products and vouchers; ₹0.15 as statement credit",
+    "redemption": "Through SmartBuy or NetBanking. Points can cover up to 70% of a travel booking. Travel, airmile transfer and statement credit are each capped at 50,000 points a month. Statement credit needs at least 500 points. Catalogue redemption costs ₹99 plus GST and statement credit ₹50 plus GST per request. Points expire after 2 years.",
+    "loungeDomestic": "3 visits per calendar quarter, only if ₹60,000 or more was spent in the previous calendar quarter",
+    "loungeInternational": "6 visits per calendar year outside India with Priority Pass; the pass must be requested after at least 4 card transactions",
+    "fuelWaiver": "No fuel surcharge waiver",
+    "forexMarkup": "2% plus GST",
+    "interestRate": "3.75% a month (45% a year) plus GST on revolving balances and cash advances",
+    "eligibility": "Indian nationals. Salaried: aged 21 to 60, net income above ₹1 lakh a month (government) or ₹1.5 lakh (others). Self-employed: aged 21 to 65, ITR above ₹18 lakh a year.",
+    "otherBenefits": [
+      "Boarding Edge: any 2 travel benefits per calendar quarter (spa, airport transfer, dining or room upgrade) by uploading a boarding pass",
+      "Air accident cover of ₹1 crore",
+      "Emergency overseas hospitalisation cover up to ₹15 lakh",
+      "Credit liability cover up to ₹9 lakh"
+    ],
+    "recentChanges": [
+      {
+        "date": "2025-07-01",
+        "change": "Points on insurance capped at 2,000 a month"
+      },
+      {
+        "date": "2025-07-01",
+        "change": "Online skill-based gaming stopped earning rewards; 1% fee applies to gaming or wallet-load spends above ₹10,000 a month"
+      },
+      {
+        "date": "2025-11-01",
+        "change": "Statement credit value set at ₹0.15 per point"
+      },
+      {
+        "date": "2026-05-15",
+        "change": "Earning changed to 5 points per ₹200; points previously accrued in multiples of ₹150"
+      },
+      {
+        "date": "2026-05-15",
+        "change": "Boarding Edge travel benefits added"
+      },
+      {
+        "date": "2026-05-15",
+        "change": "Markup on rupee-billed transactions abroad, or with overseas-registered merchants, set at 1.75%"
+      },
+      {
+        "date": "2026-07-01",
+        "change": "Domestic lounge access became conditional on ₹60,000 spend in the previous calendar quarter"
+      }
+    ],
+    "officialUrl": "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
+    "sources": [
+      "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card",
+      "https://www.hdfc.bank.in/credit-cards/regalia-gold-credit-card/fees-and-charges",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/regalia-gold-credit-card/pdfs/regalia-gold-credit-card-reward-points-t-and-cs.pdf",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/common/Credit-Cards/Regalia-Gold-Product-feature-change.pdf",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf",
+      "https://www.hdfc.bank.in/credit-cards"
+    ],
+    "unverified": [
+      "network: not stated on the bank pages checked",
+      "welcomeBenefit: the bank's card listing page also advertises a ₹2,500 gift voucher, but the product page does not list it among welcome benefits",
+      "pointValue: the product page shows statement credit at both ₹0.20 and ₹0.15; ₹0.15 is used because the December 2026 MITC states it",
+      "Quarterly milestone voucher brands: the product page says Myntra or Nykaa, an older terms PDF lists other brands"
+    ]
+  },
+  {
+    "slug": "hdfc-infinia-metal",
+    "name": "HDFC Bank Infinia Metal Edition Credit Card",
+    "bank": "HDFC Bank",
+    "network": [
+      "Visa"
+    ],
+    "status": "invite-only",
+    "joiningFee": 12500,
+    "annualFee": 12500,
+    "feeWaiver": "Renewal fee waived on ₹10 lakh spend in the 12 months before renewal",
+    "welcomeBenefit": "12,500 Reward Points after fee payment and card activation, plus first-year Club Marriott membership",
+    "rewards": [
+      {
+        "category": "Eligible retail spends",
+        "rate": "5 Reward Points per ₹150",
+        "cap": "2,00,000 points per statement cycle overall"
+      },
+      {
+        "category": "SmartBuy hotels",
+        "rate": "10X Reward Points",
+        "cap": "15,000 accelerated points per month across SmartBuy"
+      },
+      {
+        "category": "SmartBuy flights",
+        "rate": "5X Reward Points",
+        "cap": "Within the 15,000 monthly SmartBuy cap"
+      },
+      {
+        "category": "SmartBuy brand vouchers",
+        "rate": "5X Reward Points",
+        "cap": "3,000 accelerated points per month, within the 15,000 cap"
+      },
+      {
+        "category": "Insurance",
+        "rate": "5 Reward Points per ₹150",
+        "cap": "10,000 points per month"
+      },
+      {
+        "category": "Grocery",
+        "rate": "5 Reward Points per ₹150",
+        "cap": "2,000 points per month"
+      },
+      {
+        "category": "Utilities",
+        "rate": "5 Reward Points per ₹150",
+        "cap": "2,000 points per month"
+      },
+      {
+        "category": "Telecom",
+        "rate": "5 Reward Points per ₹150",
+        "cap": "2,000 points per month"
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel",
+      "Rent and property management",
+      "Government payments",
+      "Wallet loads",
+      "EasyEMI and SmartEMI",
+      "Education payments through third-party apps",
+      "Online skill-based gaming"
+    ],
+    "pointValue": "1 point = ₹1 on SmartBuy flights, hotels, Apple products and Tanishq vouchers; up to 1 airmile; up to ₹0.50 on products and vouchers; up to ₹0.30 as statement credit",
+    "redemption": "Through SmartBuy or NetBanking with no redemption fee. Points can cover up to 70% of travel, Apple or Tanishq purchases. Travel and airmiles are capped at 1.5 lakh points a month, statement credit at 50,000 a month, Tanishq vouchers at 50,000 a quarter and Apple at one product a quarter. Points expire after 3 years.",
+    "loungeDomestic": "Unlimited for primary and add-on cardholders, each using their own card; guests pay",
+    "loungeInternational": "Unlimited with Priority Pass for primary and add-on cardholders; guests cost US$27 plus GST per visit",
+    "fuelWaiver": "1% surcharge waiver on transactions of ₹400 to ₹1,00,000, up to ₹1,000 per statement cycle",
+    "forexMarkup": "2% plus GST",
+    "interestRate": "1.99% a month (23.88% a year) plus GST on revolving balances and cash advances",
+    "eligibility": "By bank invitation only; no public income threshold. To keep the card, holders need ₹18 lakh card spend in a financial year or a ₹50 lakh relationship value with the bank.",
+    "otherBenefits": [
+      "Unlimited golf games and lessons at selected courses",
+      "24x7 concierge",
+      "Stay 3 nights and pay for 2 at participating ITC hotels",
+      "1+1 buffet at participating ITC hotels",
+      "Air accident cover of ₹3 crore",
+      "Emergency overseas hospitalisation cover up to ₹50 lakh",
+      "Credit shield up to ₹9 lakh"
+    ],
+    "recentChanges": [
+      {
+        "date": "2025-07-01",
+        "change": "Points on insurance capped at 10,000 a month"
+      },
+      {
+        "date": "2025-07-01",
+        "change": "Online skill-based gaming stopped earning rewards; 1% fee applies to gaming or wallet-load spends above ₹10,000 a month"
+      },
+      {
+        "date": "2026-04-01",
+        "change": "Keeping the card now requires ₹18 lakh spend in a financial year or a ₹50 lakh relationship value"
+      },
+      {
+        "date": "2026-05-15",
+        "change": "Markup on rupee-billed transactions abroad, or with overseas-registered merchants, set at 1.75%"
+      },
+      {
+        "date": "2026-05-15",
+        "change": "Reissue fee for a lost, stolen or damaged metal card set at ₹3,500"
+      },
+      {
+        "date": "2026-07-01",
+        "change": "Accelerated points on SmartBuy brand vouchers capped at 3,000 a month"
+      }
+    ],
+    "officialUrl": "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
+    "sources": [
+      "https://www.hdfc.bank.in/credit-cards/infinia-credit-card",
+      "https://www.hdfc.bank.in/credit-cards/infinia-credit-card/eligibility",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/infinia-credit-card/rewards-points-program-terms-and-conditions.pdf",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/infinia-credit-card/airport-lounge-access-program-30sep2025.pdf",
+      "https://offers.smartbuy.hdfc.bank.in/offer_details/smartbuy/15282",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf"
+    ],
+    "unverified": [
+      "network: the bank's lounge terms mention Visa cardholders, so other networks may also be issued",
+      "SmartBuy 5X and 10X rates and caps come from the offer page valid 1 to 31 December 2026 and may change after that"
+    ]
+  },
+  {
+    "slug": "swiggy-hdfc",
+    "name": "Swiggy HDFC Bank Credit Card",
+    "bank": "HDFC Bank",
+    "network": [
+      "Mastercard"
+    ],
+    "status": "unclear",
+    "joiningFee": 500,
+    "annualFee": 500,
+    "feeWaiver": "Renewal fee waived on ₹2 lakh spend in the year before renewal",
+    "welcomeBenefit": "3-month Swiggy One membership on card activation",
+    "rewards": [
+      {
+        "category": "Swiggy app: food delivery, Instamart and Dineout",
+        "rate": "10% cashback; minimum transaction ₹249",
+        "cap": "₹1,500 per billing cycle"
+      },
+      {
+        "category": "Selected online merchants in listed categories, including Amazon, Flipkart and Cleartrip",
+        "rate": "5% cashback; minimum transaction ₹100",
+        "cap": "₹1,500 per billing cycle"
+      },
+      {
+        "category": "Other eligible spends",
+        "rate": "1% cashback; minimum transaction ₹100",
+        "cap": "₹500 per billing cycle"
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel",
+      "Rent",
+      "Government payments",
+      "Jewellery",
+      "Wallet loads, prepaid cards and gift cards",
+      "EMI transactions",
+      "Education payments",
+      "SmartPay and SmartBuy transactions",
+      "Swiggy Money Wallet, Swiggy Liquor and Swiggy Minis",
+      "Online skill-based gaming",
+      "Cash advances"
+    ],
+    "pointValue": "Cashback in rupees; no points",
+    "redemption": "Credited automatically against the next billing cycle's outstanding balance",
+    "loungeDomestic": null,
+    "loungeInternational": null,
+    "fuelWaiver": "No fuel surcharge waiver",
+    "forexMarkup": "3.5% plus GST",
+    "interestRate": "3.75% a month (45% a year) plus GST on revolving balances and cash advances",
+    "eligibility": "Salaried: Indian nationals aged 21 to 60, income of ₹15,000 a month or more. Self-employed: aged 21 to 65, ITR above ₹6 lakh a year.",
+    "otherBenefits": [
+      "Mastercard World golf programme: 4 green-fee rounds a year and 12 lessons",
+      "Extra 10% off Swiggy Dineout in birthday week, up to ₹500 on orders of ₹3,000 or more",
+      "Up to 50 days interest-free if dues are paid in full"
+    ],
+    "recentChanges": [
+      {
+        "date": "2025-05-10",
+        "change": "Amazon and Flipkart transactions under grocery code 5411 began earning 5%, for statements starting on or after this date"
+      },
+      {
+        "date": "2025-07-01",
+        "change": "Online skill-based gaming stopped earning rewards; 1% fee applies to gaming or wallet-load spends above ₹10,000 a month"
+      },
+      {
+        "date": "2026-04-17",
+        "change": "5% cashback extended to Cleartrip"
+      },
+      {
+        "date": "2026-04-21",
+        "change": "Minimum transaction for 10% Swiggy cashback set at ₹249"
+      },
+      {
+        "date": "2026-05-15",
+        "change": "Markup on rupee-billed transactions abroad, or with overseas-registered merchants, set at 1.75%"
+      },
+      {
+        "date": "2026-08",
+        "change": "Phase-out reported: holders are being moved in stages to Swiggy Ornge (default, lifetime free for migrated cards, 5% on Swiggy) or Swiggy BLCK (₹1,000 fee, 10% on Swiggy)"
+      }
+    ],
+    "officialUrl": "https://www.hdfc.bank.in/credit-cards/swiggy-hdfc-bank-credit-card",
+    "sources": [
+      "https://www.hdfc.bank.in/credit-cards/swiggy-hdfc-bank-credit-card",
+      "https://www.hdfc.bank.in/credit-cards/swiggy-hdfc-bank-credit-card/fees-and-charges",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-hdfc-bank-credit-card/pdf/terms-and-conditions-swiggy-hdfc-bank-credit-card-18092026.pdf",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-hdfc-bank-credit-card/pdf/faq-swiggy-migration-29-10-2026.pdf",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-hdfc-bank-credit-card/pdf/faq-swiggy-card-upgrade-final.pdf",
+      "https://www.hdfc.bank.in/credit-cards",
+      "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card",
+      "https://www.hdfc.bank.in/credit-cards/swiggy-blck-hdfc-bank-credit-card",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "https://www.moneycontrol.com/news/business/personal-finance/hdfc-bank-to-phase-out-existing-swiggy-credit-card-what-changes-for-cardholders-14016691.html"
+    ],
+    "unverified": [
+      "status: the bank FAQ says this card is being phased out and calls it discontinued, but its product page still has an Apply button; no bank notice on new applications was found",
+      "recentChanges: the August 2026 date comes from Moneycontrol; the phase-out, rates and fees are on the bank site",
+      "loungeDomestic and loungeInternational: no benefit is listed, but the bank does not explicitly say there is none",
+      "forexMarkup: the bank's Swiggy fee page gives 3.5% but labels it dynamic currency conversion markup; the cell for this card is blank in the text extracted from the December 2026 MITC"
+    ]
+  },
+  {
+    "slug": "tata-neu-infinity-hdfc",
+    "name": "Tata Neu Infinity HDFC Bank Credit Card",
+    "bank": "HDFC Bank",
+    "network": [
+      "Visa",
+      "RuPay"
+    ],
+    "status": "open",
+    "joiningFee": 1499,
+    "annualFee": 1499,
+    "feeWaiver": "Renewal fee waived on ₹3 lakh spend in the year before renewal",
+    "welcomeBenefit": "1,499 NeuCoins after a first transaction within 30 days of issue; not given on lifetime-free or first-year-free cards",
+    "rewards": [
+      {
+        "category": "Tata Neu and partner Tata brands (non-EMI, non-UPI)",
+        "rate": "5% back as NeuCoins",
+        "cap": "Brand-wise monthly and yearly spend limits, such as ₹1 lakh a month at BigBasket and ₹6 lakh at Croma"
+      },
+      {
+        "category": "Selected categories on the Tata Neu app or website",
+        "rate": "Extra 5% back as NeuCoins",
+        "cap": null
+      },
+      {
+        "category": "Other eligible non-UPI spends and merchant EMI",
+        "rate": "1.5% back as NeuCoins",
+        "cap": "50,000 NeuCoins per statement cycle overall"
+      },
+      {
+        "category": "UPI on the RuPay card with a Tata Neu UPI ID",
+        "rate": "1.5% back as NeuCoins (0.5% base plus 1% extra)",
+        "cap": "500 NeuCoins per calendar month across all UPI spends"
+      },
+      {
+        "category": "UPI on the RuPay card with any other UPI ID",
+        "rate": "0.5% back as NeuCoins",
+        "cap": "Within the 500 monthly UPI cap"
+      },
+      {
+        "category": "Grocery, insurance, utilities, and telecom and cable",
+        "rate": "1.5% back as NeuCoins",
+        "cap": "2,000 NeuCoins per month for each category"
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel",
+      "Wallet loads, gift or prepaid card loads and voucher purchases",
+      "Rent",
+      "Government payments",
+      "Education payments through third-party apps",
+      "Online skill-based gaming",
+      "Cash advances",
+      "Card fees and charges"
+    ],
+    "pointValue": "1 NeuCoin = ₹1 at eligible Tata brands",
+    "redemption": "NeuCoins must be claimed in the Tata Neu app within 12 months of the statement, with at least 100 per claim and up to 3 claims a day. Claimed coins last about another 12 months and can be spent at eligible Tata brands. No redemption fee.",
+    "loungeDomestic": "2 lounge vouchers per calendar quarter (up to 8 a year) on ₹50,000 spend in a calendar quarter",
+    "loungeInternational": "4 visits per calendar year, 1 per quarter; Visa cards use Priority Pass on request, RuPay cards use the RuPay lounge programme",
+    "fuelWaiver": "1% surcharge waiver on ₹400 to ₹5,000 transactions, up to ₹500 per statement cycle",
+    "forexMarkup": "2% plus GST",
+    "interestRate": "3.75% a month (45% a year) plus GST on revolving balances and cash advances",
+    "eligibility": "Indian nationals. Salaried: aged 21 to 60, income of ₹1 lakh a month. Self-employed: aged 21 to 65, ITR above ₹12 lakh a year.",
+    "otherBenefits": [
+      "Air accident cover of ₹1 crore",
+      "Emergency overseas hospitalisation cover up to ₹15 lakh",
+      "Lost card liability cover up to ₹9 lakh",
+      "Up to 50 days interest-free if dues are paid in full"
+    ],
+    "recentChanges": [
+      {
+        "date": "2025-06-01",
+        "change": "Priority Pass on Visa cards issued only on request"
+      },
+      {
+        "date": "2025-06-10",
+        "change": "Domestic lounge access moved to vouchers earned on ₹50,000 quarterly spend"
+      },
+      {
+        "date": "2025-07-01",
+        "change": "NeuCoins on insurance capped at 2,000 a month instead of 2,000 a day"
+      },
+      {
+        "date": "2025-07-01",
+        "change": "Online skill-based gaming stopped earning rewards; 1% fee applies to gaming or wallet-load spends above ₹10,000 a month"
+      },
+      {
+        "date": "2026-05-15",
+        "change": "Markup on rupee-billed transactions abroad, or with overseas-registered merchants, set at 1.75%"
+      },
+      {
+        "date": "2026-05-15",
+        "change": "Bank confirmed no change to the NeuCoin earn rate when it cut earning on many other cards"
+      },
+      {
+        "date": "2026-11-25",
+        "change": "NeuCoins from card spends no longer credited automatically; they must be claimed in the Tata Neu app"
+      }
+    ],
+    "officialUrl": "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card",
+    "sources": [
+      "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-infinity-credit-card/pdf/tata_neu_infinity_card_tnc.pdf",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf",
+      "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/generic-mailer-tnc.pdf"
+    ],
+    "unverified": [
+      "Cap on the extra 5% NeuCoins for selected Tata Neu categories: the bank's terms state none and leave category rules to the Tata Neu app"
+    ]
+  }
+]

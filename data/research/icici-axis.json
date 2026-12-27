@@ -1,0 +1,486 @@
+[
+  {
+    "slug": "amazon-pay-icici",
+    "name": "Amazon Pay ICICI Bank Credit Card",
+    "bank": "ICICI Bank",
+    "network": [
+      "Visa"
+    ],
+    "status": "invite-only",
+    "joiningFee": 0,
+    "annualFee": 0,
+    "feeWaiver": "Not needed: no joining or annual fee",
+    "welcomeBenefit": null,
+    "rewards": [
+      {
+        "category": "Amazon.in shopping, Prime members",
+        "rate": "5%",
+        "cap": "No cap"
+      },
+      {
+        "category": "Amazon.in shopping, non-Prime members",
+        "rate": "3%",
+        "cap": "No cap"
+      },
+      {
+        "category": "Flights and hotels booked through Amazon Pay",
+        "rate": "5% for Prime members, 3% for others",
+        "cap": "No cap"
+      },
+      {
+        "category": "Recharges, bill payments and similar digital categories on Amazon Pay, and physical gift cards",
+        "rate": "2%",
+        "cap": null
+      },
+      {
+        "category": "Partner merchants paid through Amazon Pay (100+)",
+        "rate": "2%",
+        "cap": null
+      },
+      {
+        "category": "Other eligible spends outside Amazon",
+        "rate": "1%",
+        "cap": "No cap"
+      }
+    ],
+    "rewardExclusions": [
+      "International transactions",
+      "Education",
+      "Utilities paid outside Amazon",
+      "Fuel",
+      "Rent",
+      "Gold, silver and other precious metals (including gold coins via Amazon Pay)",
+      "Tax payments",
+      "EMI transactions",
+      "Cash withdrawals",
+      "Fees and interest"
+    ],
+    "pointValue": "1 point = ₹1 of Amazon Pay balance (rates are a percentage of spend, credited as balance)",
+    "redemption": "Added automatically to the linked Amazon account as Amazon Pay balance within 2 working days of the billing cycle ending",
+    "loungeDomestic": null,
+    "loungeInternational": null,
+    "fuelWaiver": "1% surcharge waiver on fuel; ICICI's general terms limit fuel waivers to ₹50,000 of fuel spend per statement cycle",
+    "forexMarkup": "1.99% plus GST",
+    "interestRate": "3.75% per month (45% a year)",
+    "eligibility": "Indian citizen aged 18 or over with income of at least ₹30,000 a month (salaried or self-employed). ICICI describes the card as invite-only",
+    "otherBenefits": [
+      "3-month no-cost EMI on eligible Amazon.in purchases",
+      "Add-on cards carry no fee"
+    ],
+    "recentChanges": [
+      {
+        "date": "2025-10-11",
+        "change": "Forex markup cut from 3.5% to 1.99%"
+      },
+      {
+        "date": "2025-10-11",
+        "change": "Rewards stopped on international, education and non-Amazon utility spends"
+      },
+      {
+        "date": "2026-01-15",
+        "change": "Dynamic currency conversion fee set at 1.99%"
+      },
+      {
+        "date": "2026-12-11",
+        "change": "Card replacement fee raised from ₹200 to ₹300 plus GST"
+      }
+    ],
+    "officialUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
+    "sources": [
+      "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
+      "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/tc-for-amazon-pay-credit-card.pdf",
+      "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
+      "https://www.icici.bank.in/personal-banking/cards/credit-card/upcoming-changes-features-and-charges",
+      "https://www.icicibank.com/about-us/news-room/2025/amazon-pay-and-icici-bank-renew-partnership-enhance-indias-most-adopted-co-branded-credit-card"
+    ],
+    "unverified": [
+      "status: ICICI's page says invite-only but also shows an Apply button that leads to Amazon; who is actually offered the card was not tested",
+      "network: Visa is taken from the card image description on ICICI's page; other networks not confirmed",
+      "welcomeBenefit: none found on ICICI's pages; Amazon's own card page could not be read",
+      "loungeDomestic and loungeInternational: ICICI's page lists no lounge access, but does not expressly rule it out",
+      "rewards: whether the 2% categories have a cap is not stated"
+    ]
+  },
+  {
+    "slug": "icici-coral",
+    "name": "ICICI Bank Coral Credit Card",
+    "bank": "ICICI Bank",
+    "network": [
+      "RuPay"
+    ],
+    "status": "open",
+    "joiningFee": 500,
+    "annualFee": 500,
+    "feeWaiver": "Next year's fee waived if you spend over ₹1.5 lakh in the card year (rent, government, education and EMI spends do not count)",
+    "welcomeBenefit": null,
+    "rewards": [
+      {
+        "category": "Retail spends",
+        "rate": "2 points per ₹100",
+        "cap": "Points on grocery and department stores only up to ₹20,000 of spend per statement cycle; transport up to ₹10,000"
+      },
+      {
+        "category": "Utilities and insurance",
+        "rate": "1 point per ₹100",
+        "cap": "Points only up to ₹40,000 of spend per statement cycle in each category"
+      },
+      {
+        "category": "Annual spend milestone",
+        "rate": "2,000 points at ₹2 lakh, then 1,000 per extra ₹1 lakh",
+        "cap": "10,000 points per card year"
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel",
+      "Rent",
+      "Wallet loads",
+      "Cash withdrawals",
+      "EMI transactions"
+    ],
+    "pointValue": null,
+    "redemption": "Redeem on the ICICI Bank Rewards platform (iMobile or net banking) or iShop for vouchers, travel and products. Points last 36 months. Handling fee is ₹99 for catalogue orders or ₹25 at online partner brands, plus GST",
+    "loungeDomestic": "1 airport lounge visit per quarter if you spent ₹75,000 in the previous spends quarter (primary cardholder only)",
+    "loungeInternational": null,
+    "fuelWaiver": "1% surcharge waiver on ₹400 to ₹4,000 transactions at HPCL pumps, when paid on an ICICI Merchant Services machine",
+    "forexMarkup": "3.5% plus GST",
+    "interestRate": "3.75% per month (45% a year)",
+    "eligibility": "Indian citizen aged 21 to 65; salaried with ₹20,000 a month or self-employed with ₹2.4 lakh a year",
+    "otherBenefits": [
+      "25% off up to ₹100 on BookMyShow, twice a month, if you spent ₹25,000 in the previous spends quarter",
+      "1 railway lounge visit per quarter (4 a year)",
+      "RuPay variant: ₹2 lakh personal accident cover and concierge",
+      "Add-on card fee is ₹199"
+    ],
+    "recentChanges": [
+      {
+        "date": "2025-01-01",
+        "change": "Airport lounge visit now needs ₹75,000 spend in the previous quarter"
+      },
+      {
+        "date": "2026-01-15",
+        "change": "Dynamic currency conversion fee raised from 1% to 3.5%"
+      },
+      {
+        "date": "2026-01-15",
+        "change": "New fees: 2% on skill gaming, 1% on wallet loads of ₹5,000 or more, 1% on transport transactions above ₹50,000"
+      },
+      {
+        "date": "2026-02-01",
+        "change": "Points on transport spends limited to ₹10,000 of spend per statement cycle"
+      },
+      {
+        "date": "2026-04-01",
+        "change": "BookMyShow offer now needs ₹25,000 spend in the previous spends quarter"
+      },
+      {
+        "date": "2026-12-11",
+        "change": "Card replacement fee raised from ₹200 to ₹300 plus GST"
+      }
+    ],
+    "officialUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
+    "sources": [
+      "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
+      "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
+      "https://www.icici.bank.in/personal-banking/cards/credit-card/upcoming-changes-features-and-charges",
+      "https://www.icici.bank.in/personal-banking/cards/credit-card/credit-card-services/rewards",
+      "https://www.icicibank.com/blogs/credit-card/best-credit-card-in-india"
+    ],
+    "unverified": [
+      "pointValue: ICICI publishes no rupee value; review sites say about ₹0.25 per point",
+      "network: only RuPay is confirmed as current; the page mentions an American Express variant, and Visa or Mastercard availability was not confirmed",
+      "feeWaiver: the product page says ₹1.5 lakh, but the text extracted from the 22 Dec 2026 MITC reads 1,500 for Coral (Rubyx shows a similar oddity), so check the PDF by eye",
+      "rewards caps: the MITC table headings are read as spend limits per category",
+      "welcomeBenefit: none listed by ICICI",
+      "loungeInternational: none listed by ICICI"
+    ]
+  },
+  {
+    "slug": "flipkart-axis",
+    "name": "Flipkart Axis Bank Credit Card",
+    "bank": "Axis Bank",
+    "network": [],
+    "status": "open",
+    "joiningFee": 500,
+    "annualFee": 500,
+    "feeWaiver": "Annual fee waived on spends above ₹3.5 lakh in the previous card year (rent and wallet loads do not count)",
+    "welcomeBenefit": "₹250 Flipkart voucher after a first transaction within 30 days (paid cards only), plus 50% off up to ₹100 for first-time Swiggy users",
+    "rewards": [
+      {
+        "category": "Myntra",
+        "rate": "7.5% cashback",
+        "cap": "₹4,000 per statement quarter"
+      },
+      {
+        "category": "Flipkart (excluding Flipkart Health)",
+        "rate": "5% cashback",
+        "cap": "₹4,000 per statement quarter"
+      },
+      {
+        "category": "Cleartrip",
+        "rate": "5% cashback",
+        "cap": "₹4,000 per statement quarter"
+      },
+      {
+        "category": "Preferred merchants (list set by the bank)",
+        "rate": "4% cashback",
+        "cap": "No cap"
+      },
+      {
+        "category": "Other eligible spends",
+        "rate": "1% cashback",
+        "cap": "No cap"
+      }
+    ],
+    "rewardExclusions": [
+      "Utilities and telecom",
+      "Fuel",
+      "Rent",
+      "Wallet loads",
+      "Insurance",
+      "Education",
+      "Government services",
+      "Gold, jewellery and watches",
+      "Gift cards",
+      "Financial institutions and cash advances",
+      "EMI transactions",
+      "Tolls, bridge and road fees",
+      "Transactions under ₹100"
+    ],
+    "pointValue": "Direct cashback, no points",
+    "redemption": "Credited automatically to the card account in the next billing cycle",
+    "loungeDomestic": "None; the benefit has been withdrawn",
+    "loungeInternational": null,
+    "fuelWaiver": "1% surcharge waiver on ₹400 to ₹4,000 transactions, up to ₹400 per statement cycle",
+    "forexMarkup": "3.5% plus GST",
+    "interestRate": "3.75% per month (55.55% a year)",
+    "eligibility": "Indian resident aged 18 to 70; no minimum income is stated",
+    "otherBenefits": [
+      "Wednesday offers on MakeMyTrip, Swiggy and Tira",
+      "Axis Dining Delights restaurant offers",
+      "EMI conversion on purchases of ₹2,500 or more",
+      "1% fee on rent payments and on education payments made through third-party apps",
+      "1% fee when statement-cycle spend reaches ₹25,000 on utilities, ₹10,000 on wallet loads, ₹50,000 on fuel or ₹10,000 on online skill gaming"
+    ],
+    "recentChanges": [
+      {
+        "date": "2025-06-20",
+        "change": "Myntra cashback raised from 1% to 7.5%; ₹4,000 quarterly cap applied each to Myntra, Flipkart and Cleartrip"
+      },
+      {
+        "date": "2025-06-20",
+        "change": "Complimentary domestic lounge visits ended; welcome voucher cut from ₹500 to ₹250"
+      },
+      {
+        "date": "2026-08-28",
+        "change": "Dynamic currency conversion markup raised from 1.5% to 3.5%; late fee is ₹1,300 for dues above ₹50,000"
+      },
+      {
+        "date": "2026-08-28",
+        "change": "No cashback on tolls, bridge and road fees; gift cards stay excluded but are now a separate spend category"
+      }
+    ],
+    "officialUrl": "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
+    "sources": [
+      "https://www.axis.bank.in/cards/credit-card/flipkart-axisbank-credit-card",
+      "https://www.axis.bank.in/cards/credit-card",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf?sfvrsn=b55a0e1a_5",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-flipkart-axis-bank-credit-card.pdf?sfvrsn=5a68a36d_3",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/tncs-for-flipkart-welcome-benefit.pdf?sfvrsn=9ce2efcd_1",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+      "https://campaign.axis.bank.in/generic/terms-and-conditions-generic-all.pdf",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-airport-lounge-access-program.pdf?sfvrsn=843429b3_12"
+    ],
+    "unverified": [
+      "network: not stated on the Axis pages read",
+      "names of the 4% preferred merchants: the bank's list PDF had no readable names; the cashback terms do mention Swiggy food delivery",
+      "loungeInternational: none listed by Axis",
+      "date lounge access ended: the card's terms say 20 June 2025, while Axis's lounge PDF says 20 June 2024"
+    ]
+  },
+  {
+    "slug": "axis-ace",
+    "name": "Axis Bank ACE Credit Card",
+    "bank": "Axis Bank",
+    "network": [],
+    "status": "closed",
+    "joiningFee": 499,
+    "annualFee": 499,
+    "feeWaiver": "Joining fee waived on ₹10,000 spend within 45 days; annual fee waived on spends above ₹2 lakh in the previous card year (rent and wallet loads do not count)",
+    "welcomeBenefit": null,
+    "rewards": [
+      {
+        "category": "Utility bills, DTH and mobile recharges on Google Pay (Android)",
+        "rate": "5% cashback",
+        "cap": "₹500 per statement, shared with the 4% category"
+      },
+      {
+        "category": "Swiggy, Zomato and Ola",
+        "rate": "4% cashback",
+        "cap": "₹500 per statement, shared with the 5% category"
+      },
+      {
+        "category": "Other eligible spends",
+        "rate": "1.5% cashback",
+        "cap": "No cap"
+      }
+    ],
+    "rewardExclusions": [
+      "Utilities and telecom paid outside Google Pay",
+      "Fuel",
+      "Rent",
+      "Wallet loads",
+      "Insurance",
+      "Education",
+      "Government services",
+      "Gold, jewellery and watches",
+      "Gift cards",
+      "Financial institutions and cash advances",
+      "EMI transactions",
+      "Tolls, bridge and road fees"
+    ],
+    "pointValue": "Direct cashback, no points",
+    "redemption": "Credited automatically to the card account in the next billing cycle",
+    "loungeDomestic": "4 visits per calendar year at select airports, if you spent ₹50,000 in the previous 3 calendar months (waived for the issue month and the next 3 months on new cards)",
+    "loungeInternational": null,
+    "fuelWaiver": "1% surcharge waiver on ₹400 to ₹4,000 transactions, up to ₹500 per statement",
+    "forexMarkup": "3.5% plus GST",
+    "interestRate": "3.75% per month (55.55% a year)",
+    "eligibility": null,
+    "otherBenefits": [
+      "Dining offer of up to 15% off, up to ₹500 a month, shown in the bank's value chart",
+      "EMI conversion on purchases of ₹2,500 or more",
+      "1% fee on rent payments and on education payments made through third-party apps",
+      "1% fee when statement-cycle spend reaches ₹25,000 on utilities, ₹10,000 on wallet loads, ₹50,000 on fuel or ₹10,000 on online skill gaming"
+    ],
+    "recentChanges": [
+      {
+        "date": "2025-06-20",
+        "change": "Excluded spends now identified by spend category instead of merchant code; the excluded list itself did not change"
+      },
+      {
+        "date": "2026-08-28",
+        "change": "Dynamic currency conversion markup raised from 1.5% to 3.5%; late fee is ₹1,300 for dues above ₹50,000"
+      },
+      {
+        "date": "2026-08-28",
+        "change": "No cashback on tolls, bridge and road fees; gift cards stay excluded but are now a separate spend category"
+      }
+    ],
+    "officialUrl": "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card",
+    "sources": [
+      "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card",
+      "https://www.axis.bank.in/cards/credit-card",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-ace-credit-card-tncs.pdf?sfvrsn=a3effc42_6",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-axis-bank-ace-credit-card.pdf?sfvrsn=1109dfe1_4",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+      "https://campaign.axis.bank.in/generic/terms-and-conditions-generic-all.pdf",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-airport-lounge-access-program.pdf?sfvrsn=843429b3_12",
+      "https://www.instagram.com/reel/DePJ7BoBugX/"
+    ],
+    "unverified": [
+      "status: no Axis closure notice found. Marked closed because Axis's card list shows no Apply link for ACE while most cards have one, and social posts (search summaries only) say new applications stopped in 2026",
+      "network: not stated on the Axis pages read",
+      "eligibility: not stated on the ACE page",
+      "welcomeBenefit: none listed beyond the joining fee waiver",
+      "loungeInternational: none listed by Axis"
+    ]
+  },
+  {
+    "slug": "axis-atlas",
+    "name": "Axis Bank Atlas Credit Card",
+    "bank": "Axis Bank",
+    "network": [],
+    "status": "closed",
+    "joiningFee": 5000,
+    "annualFee": 5000,
+    "feeWaiver": "No spend-based waiver listed",
+    "welcomeBenefit": "2,500 EDGE Miles after a first transaction within 37 days of card issue (paid cards)",
+    "rewards": [
+      {
+        "category": "Travel EDGE portal, and direct airline and hotel bookings",
+        "rate": "5 EDGE Miles per ₹100",
+        "cap": "₹2 lakh of spend per month, then 2 miles per ₹100"
+      },
+      {
+        "category": "Other eligible spends, including online travel agencies",
+        "rate": "2 EDGE Miles per ₹100",
+        "cap": null
+      },
+      {
+        "category": "Annual spend milestones",
+        "rate": "2,500 miles at ₹3 lakh, 2,500 more at ₹7.5 lakh, 5,000 more at ₹15 lakh",
+        "cap": "10,000 miles per year"
+      },
+      {
+        "category": "Renewal bonus after paying the annual fee",
+        "rate": "Silver none, Gold 2,500 miles, Platinum 5,000 miles",
+        "cap": null
+      }
+    ],
+    "rewardExclusions": [
+      "Gold and jewellery",
+      "Rent",
+      "Wallet loads",
+      "Government institutions",
+      "Insurance",
+      "Fuel",
+      "Utilities and telecom"
+    ],
+    "pointValue": "1 EDGE Mile = ₹1 on Travel EDGE. Transfers: 1 mile = 2 partner miles until 31 Dec 2026; from 1 Jan 2027, Group A gives 1 partner mile per 2 EDGE Miles and Group B gives 1 for 1",
+    "redemption": "Book flights, hotels and experiences on Travel EDGE (₹99 fee per redemption) or transfer to airline and hotel partners (₹199 fee per transfer), plus GST. Minimum 500 miles. Transfers are capped at 30,000 miles a year to Group A and 1,20,000 to Group B",
+    "loungeDomestic": "Per year by tier: Silver 8, Gold 12, Platinum 18, guests included; no minimum spend",
+    "loungeInternational": "Per year by tier: Silver 4, Gold 6, Platinum 12, guests included",
+    "fuelWaiver": "1% surcharge waiver on ₹400 to ₹4,000 transactions, up to ₹400 per statement cycle",
+    "forexMarkup": "3.5% plus GST",
+    "interestRate": "3.75% per month (55.55% a year)",
+    "eligibility": "Indian resident aged 18 to 70; net annual income of ₹12 lakh (salaried) or ₹15 lakh (self-employed)",
+    "otherBenefits": [
+      "Tiers by yearly spend: Silver at the start, Gold at ₹7.5 lakh, Platinum at ₹15 lakh",
+      "1% fee on rent payments and on education payments made through third-party apps",
+      "1% fee when statement-cycle spend reaches ₹25,000 on utilities, ₹10,000 on wallet loads, ₹50,000 on fuel or ₹10,000 on online skill gaming"
+    ],
+    "recentChanges": [
+      {
+        "date": "2025-06-20",
+        "change": "Excluded spends now identified by spend category instead of merchant code"
+      },
+      {
+        "date": "2025-10-01",
+        "change": "Unused miles can be forfeited 30 days after card closure, or if the minimum due is unpaid for over 90 days"
+      },
+      {
+        "date": "2026-08-21",
+        "change": "Dynamic currency conversion markup revised to 3.5%"
+      },
+      {
+        "date": "2027-01-01",
+        "change": "Upcoming: transfer ratios cut to 2 EDGE Miles = 1 partner mile for Group A and 1:1 for Group B"
+      },
+      {
+        "date": "2027-07-01",
+        "change": "Upcoming: annual fee doubles to ₹10,000 plus tax for renewals on or after this date"
+      }
+    ],
+    "officialUrl": "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card",
+    "sources": [
+      "https://www.axis.bank.in/cards/credit-card/axis-bank-atlas-credit-card",
+      "https://www.axis.bank.in/cards/credit-card",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-axis-atlas-credit-card.pdf?sfvrsn=e2a954bf_2",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-of-features-of-axis-bank-atlas-credit-card.pdf?sfvrsn=8bde9bb5_8",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-atlas-credit-card.pdf?sfvrsn=59a8dacd_2",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/mitc-credit-cards.pdf",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-airport-lounge-access-program.pdf?sfvrsn=843429b3_12",
+      "https://www.axis.bank.in/miles-transfer",
+      "https://technofino.in/community/threads/axis-atlas-credit-card-applications-closed-from-august-31st-2025.43784/page-4",
+      "https://www.insideflyer.com/posts/axis-atlas-transfer-values-fall-as-fee-doubles/"
+    ],
+    "unverified": [
+      "status: no Axis closure notice found. Marked closed because Axis's card list shows no Apply link for Atlas, and forum and review sites say applications closed on 31 Aug 2025",
+      "network: not stated outright; the terms refer to Visa merchant codes",
+      "partners in Group A and Group B: official list not read",
+      "pre-2027 transfer ratio: Axis states 1:2, but a third-party guide says some partners (such as Accor and Qatar Airways) are 2:1",
+      "dynamic currency conversion date: the Atlas page says 21 Aug 2026, Axis's general notice says 28 Aug 2026",
+      "rewards on tolls and gift cards: the Atlas terms do not list them as excluded, but Axis's general August 2026 notice does"
+    ]
+  }
+]

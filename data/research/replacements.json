@@ -1,0 +1,463 @@
+[
+  {
+    "slug": "airtel-axis",
+    "name": "Airtel Axis Bank Credit Card",
+    "bank": "Axis Bank",
+    "network": [
+      "RuPay"
+    ],
+    "status": "open",
+    "joiningFee": 500,
+    "annualFee": 500,
+    "feeWaiver": "Annual fee waived if yearly spend goes over ₹2 lakh (rent, wallet loads and gift cards don't count)",
+    "welcomeBenefit": "₹250 Amazon voucher after the first transaction within 30 days; not given on cards issued without a joining fee",
+    "rewards": [
+      {
+        "category": "Airtel mobile, broadband, WiFi and DTH bills via the Airtel Thanks app",
+        "rate": "25% cashback",
+        "cap": "2 times the 1% base cashback earned in the same statement month"
+      },
+      {
+        "category": "Other utility bills via the Airtel Thanks app",
+        "rate": "10% cashback",
+        "cap": "Equal to the 1% base cashback earned in the same statement month"
+      },
+      {
+        "category": "Zomato, Blinkit and District Movies",
+        "rate": "10% value back, paid into the partner's wallet (coupon needed; UPI payments don't count)",
+        "cap": "₹200 per partner a month; minimum order ₹499 on Zomato and Blinkit"
+      },
+      {
+        "category": "Other eligible spends",
+        "rate": "1% cashback",
+        "cap": "No cap"
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel",
+      "Rent",
+      "Wallet loads",
+      "Jewellery",
+      "Insurance",
+      "Education services",
+      "Government services",
+      "Utilities and telecom paid outside the Airtel Thanks app",
+      "Gift cards",
+      "Tolls, bridge and road fees",
+      "EMI transactions",
+      "Cash advances and financial institutions",
+      "Zomato, Blinkit and District orders that get the 10% value back"
+    ],
+    "pointValue": "Not a points card; cashback is paid in rupees",
+    "redemption": "Cashback is credited to the card account automatically; the 10% on Zomato, Blinkit and District goes to that partner's wallet",
+    "loungeDomestic": null,
+    "loungeInternational": null,
+    "fuelWaiver": "1% surcharge waiver on transactions of ₹400 to ₹4,000, up to ₹500 per statement month",
+    "forexMarkup": "3.5%",
+    "interestRate": "3.75% a month (55.55% a year)",
+    "eligibility": "Age 18 to 70 and resident in India. No minimum income published for this card.",
+    "otherBenefits": [
+      "Free add-on card",
+      "Purchases of ₹1,500 or more can be converted to EMI",
+      "Wednesday offers: up to 15% off on MakeMyTrip and Goibibo, 10% on Swiggy, and 10% up to ₹1,000 on Tira",
+      "Cashback is rounded down on each transaction"
+    ],
+    "recentChanges": [
+      {
+        "date": "2026-08-28",
+        "change": "All Axis cards: fee on rupee payments to foreign merchants rose from 1.5% to 3.5%, late fee is ₹1,300 on dues above ₹50,000, and tolls, bridge and road fees earn no cashback"
+      },
+      {
+        "date": "2026-04-12",
+        "change": "Caps on the 25% and 10% cashback changed from ₹250 each a month to 2 times and 1 times the base cashback"
+      },
+      {
+        "date": "2026-04-12",
+        "change": "10% cashback on Swiggy, Zomato and BigBasket was replaced by 10% value back on Zomato, Blinkit and District"
+      },
+      {
+        "date": "2026-04-12",
+        "change": "The 4 free domestic lounge visits a year ended"
+      }
+    ],
+    "officialUrl": "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+    "sources": [
+      "https://www.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
+      "https://www.axis.bank.in/cards/credit-card",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-airtel-cbcc-cvp.pdf",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-cashback-for-airtel-axis-bank-credit-card.pdf",
+      "https://campaign.axis.bank.in/generic/terms-and-conditions-generic-all.pdf",
+      "https://www.airtel.in/finance/credit-card/rupay"
+    ],
+    "unverified": [
+      "network: RuPay comes from Airtel's own application page; the Axis pages don't name a network, and Visa or Mastercard availability was not confirmed",
+      "redemption: the bank's terms give two timings for the cashback credit (next billing cycle, and a 60-day cycle), so no timing is stated",
+      "loungeDomestic: Airtel's page description still mentions lounge access, but Axis says it ended on 12 April 2026",
+      "eligibility: minimum income is not published"
+    ]
+  },
+  {
+    "slug": "hpcl-icici-super-saver",
+    "name": "ICICI Bank HPCL Super Saver Credit Card",
+    "bank": "ICICI Bank",
+    "network": [
+      "RuPay"
+    ],
+    "status": "open",
+    "joiningFee": 500,
+    "annualFee": 500,
+    "feeWaiver": "Annual fee waived on ₹1.5 lakh spend in the previous year (EMI excluded)",
+    "welcomeBenefit": "2,000 reward points after paying the joining fee and spending ₹5,000 within 45 days",
+    "rewards": [
+      {
+        "category": "Fuel at HPCL pumps and on the HP Pay app",
+        "rate": "4% cashback",
+        "cap": "₹200 a month"
+      },
+      {
+        "category": "HPCL fuel paid through the HP Pay app (extra)",
+        "rate": "1.5% as HP Pay Happy Coins (6 per ₹100)",
+        "cap": "No separate cap found"
+      },
+      {
+        "category": "Utilities, groceries, telecom, government and tax payments, and department stores",
+        "rate": "20 points per ₹100 (5%)",
+        "cap": "400 points per statement cycle"
+      },
+      {
+        "category": "Other retail spends, including international",
+        "rate": "2 points per ₹100 (about 0.5%)",
+        "cap": "No overall cap stated; insurance earns only on the first ₹40,000 per statement cycle"
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel (earns cashback at HPCL instead of points)",
+      "Rent",
+      "E-wallet loads",
+      "Cash advances",
+      "EMI, balance transfers and personal loans on the card",
+      "Fees and charges"
+    ],
+    "pointValue": "About ₹0.25 per point, worked out from the bank's 20 points = 5% figure",
+    "redemption": "Through ICICI Bank Rewards; fee of ₹99 for catalogue items or ₹25 for online partner brands, plus GST",
+    "loungeDomestic": "1 visit a quarter after spending ₹75,000 in the previous quarter (primary cardholder only)",
+    "loungeInternational": null,
+    "fuelWaiver": "1% surcharge waiver at HPCL pumps on transactions of ₹400 to ₹4,000",
+    "forexMarkup": "3.5%",
+    "interestRate": "3.75% a month (45% a year)",
+    "eligibility": "Indian citizen aged 21 to 65; salaried income of ₹20,000 or more a month, or self-employed income of ₹2.4 lakh or more a year",
+    "otherBenefits": [
+      "25% off up to ₹100 on BookMyShow (at least 2 tickets), twice a month after spending ₹25,000 in the previous quarter",
+      "24x7 roadside assistance for the primary cardholder, only when the joining or annual fee has been paid",
+      "RuPay variant: ₹2 lakh personal accident cover and concierge service"
+    ],
+    "recentChanges": [
+      {
+        "date": "2026-12-15",
+        "change": "Free INOX movie ticket benefit ended on this card, as reported by Mint"
+      },
+      {
+        "date": "2026-04-01",
+        "change": "BookMyShow offer needs ₹25,000 spend in the previous quarter"
+      },
+      {
+        "date": "2026-02-01",
+        "change": "Insurance spends earn points only up to ₹40,000 per statement cycle"
+      },
+      {
+        "date": "2026-01-15",
+        "change": "ICICI cards: 3.5% fee on rupee payments to foreign merchants, 1% on wallet loads of ₹5,000 or more, 1% on transport payments above ₹50,000 and 2% on online gaming"
+      }
+    ],
+    "officialUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/hpcl-super-saver",
+    "sources": [
+      "https://www.icici.bank.in/personal-banking/cards/credit-card/hpcl-super-saver",
+      "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/hpcl-super-saver-credit-card-tnc-updated.pdf",
+      "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
+      "https://www.icici.bank.in/personal-banking/cards/credit-card/upcoming-changes-features-and-charges",
+      "https://www.livemint.com/money/personal-finance/icici-bank-to-end-free-insurance-inox-movie-benefits-on-select-credit-cards-from-15-december-check-affected-cards-11797267529972.html",
+      "https://upstox.com/news/personal-finance/latest-updates/2026-credit-card-rule-changes-by-icici-bank-full-details-inside/article-186652/"
+    ],
+    "unverified": [
+      "network: only RuPay is confirmed as a current variant; the page's FAQs mention American Express, and Visa or Mastercard availability was not confirmed",
+      "pointValue: ICICI publishes no direct rupee value for this card; the figure is implied by its 5% claim",
+      "rewards: ICICI's fee document caps transport spends that earn points at ₹10,000 per cycle on 'HPCL' cards from 1 February 2026, but doesn't say if that includes the Super Saver",
+      "rewards: no cap on the 1.5% Happy Coins was found",
+      "recentChanges: the end of the INOX benefit comes from Mint only; ICICI's product page lists a BookMyShow offer and no INOX offer",
+      "otherBenefits: one FAQ on ICICI's page calls the BookMyShow offer complimentary tickets, while the rest of the page says 25% off up to ₹100"
+    ]
+  },
+  {
+    "slug": "idfc-first-select",
+    "name": "IDFC FIRST Select Credit Card",
+    "bank": "IDFC FIRST Bank",
+    "network": [],
+    "status": "open",
+    "joiningFee": 0,
+    "annualFee": 0,
+    "feeWaiver": "Lifetime free; no spend needed",
+    "welcomeBenefit": "₹500 gift voucher on ₹5,000 spend within 30 days, plus 5% cashback up to ₹1,000 on the first EMI transaction within 30 days",
+    "rewards": [
+      {
+        "category": "Dining, travel, international and birthday spends",
+        "rate": "10 points per ₹200 (1.25%)",
+        "cap": "No separate cap; points stop once spends in a cycle pass the credit limit"
+      },
+      {
+        "category": "Other eligible spends",
+        "rate": "3 points per ₹200 (about 0.38%)",
+        "cap": "No separate cap; points stop once spends in a cycle pass the credit limit"
+      },
+      {
+        "category": "Utilities, insurance, railways and FASTag",
+        "rate": "1 point per ₹200 (about 0.13%)",
+        "cap": "No separate cap; points stop once spends in a cycle pass the credit limit"
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel",
+      "EMI transactions",
+      "Cash withdrawals"
+    ],
+    "pointValue": "₹0.25 per point",
+    "redemption": "Vouchers, gift cards and flight or hotel bookings through the bank's app or rewards portal; ₹99 plus GST per redemption; points last 24 months",
+    "loungeDomestic": "1 airport visit a quarter after spending ₹20,000 in the previous calendar month",
+    "loungeInternational": null,
+    "fuelWaiver": "1% surcharge waiver on transactions of ₹200 to ₹5,000, up to ₹300 per statement cycle",
+    "forexMarkup": "0%",
+    "interestRate": "0.71% to 3.85% a month (8.5% to 46.2% a year)",
+    "eligibility": "Annual income of ₹12 lakh or more",
+    "otherBenefits": [
+      "4 railway lounge visits a quarter after spending ₹20,000 in the previous calendar month",
+      "Buy one, get one movie ticket up to ₹125 on the District app, twice a month after spending ₹20,000 in the previous calendar month",
+      "Trip cancellation cover up to ₹10,000",
+      "Interest-free cash withdrawal for up to 45 days, with a ₹199 plus GST fee each time",
+      "Roadside assistance up to 4 times a year",
+      "Add-on cards cost ₹499"
+    ],
+    "recentChanges": [
+      {
+        "date": "2026-09-17",
+        "change": "Forex markup cut to zero on all IDFC FIRST credit cards (this card charged 1.99% before)"
+      },
+      {
+        "date": "2026-06-18",
+        "change": "Dining, travel and international spends earn 10X from the first eligible transaction, instead of only after ₹20,000 a cycle"
+      },
+      {
+        "date": "2026-06-18",
+        "change": "Reward points now expire after 24 months, and the movie offer needs ₹20,000 spend in the previous month"
+      }
+    ],
+    "officialUrl": "https://www.idfcfirst.bank.in/credit-card/select",
+    "sources": [
+      "https://www.idfcfirst.bank.in/credit-card/select",
+      "https://www.idfcfirst.bank.in/MITC.pdf",
+      "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Select-Privileges.pdf",
+      "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/Select-Product-Guide-28-03-24.pdf",
+      "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/news-media/press-release/Press-Release-IDFC-FIRST-Bank-introduces-Zero-Forex-Markup-across-all-its-Credit-Cards-existing-and-new-1709.pdf",
+      "https://www.paisabazaar.com/credit-card/idfc-first-credit-card-zero-forex-markup-update/",
+      "https://www.scribd.com/document/1042984148/FIRST-Select-Credit-Card-Communication-May-26",
+      "https://www.card24.ai/idfc-first/idfc-first-select-credit-card-review"
+    ],
+    "unverified": [
+      "network: not stated on the bank pages read",
+      "rewards: rent, government, education and wallet loads don't get 10X, but the bank doesn't clearly say what they earn",
+      "rewards: a separate UPI rate (1X up to ₹2,000, 3X above) appears only in a third-party copy of the bank's customer notice, so it is left out",
+      "redemption: one FAQ on the bank's page still says points never expire; the expiry FAQ and the fee document say 24 months",
+      "loungeDomestic: one FAQ says the ₹20,000 is spent in the current month to unlock the next month; the lounge terms say previous month",
+      "recentChanges: the zero-markup date is the bank's press release date; Paisabazaar gives 9 September 2026",
+      "recentChanges: a cut from 2 airport lounge visits a quarter to 1 is reported only by third-party sites, with different dates, so it is left out",
+      "otherBenefits: air accident and personal accident cover exist, but the published amounts conflict, so none is given"
+    ]
+  },
+  {
+    "slug": "axis-horizon",
+    "name": "Axis Bank Horizon Credit Card",
+    "bank": "Axis Bank",
+    "network": [
+      "Visa",
+      "Mastercard"
+    ],
+    "status": "open",
+    "joiningFee": 3000,
+    "annualFee": 3000,
+    "feeWaiver": null,
+    "welcomeBenefit": "5,000 EDGE Miles if the first transaction is ₹1,000 or more and made within 30 days (fee-paying cards only)",
+    "rewards": [
+      {
+        "category": "Travel EDGE portal and direct airline websites",
+        "rate": "5 EDGE Miles per ₹100",
+        "cap": "No cap stated"
+      },
+      {
+        "category": "Other eligible spends, including online travel agents",
+        "rate": "2 EDGE Miles per ₹100",
+        "cap": "No cap stated"
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel",
+      "Rent",
+      "Wallet loads",
+      "Gift cards",
+      "Utilities and telecom",
+      "Insurance",
+      "Education",
+      "Government payments",
+      "Transport and tolls",
+      "EMI transactions",
+      "Cash withdrawals",
+      "Fees and charges"
+    ],
+    "pointValue": "₹1 per EDGE Mile in the bank's own value chart",
+    "redemption": "Travel EDGE bookings, transfer to partner airline and hotel programmes, or the catalogue; minimum 500 miles",
+    "loungeDomestic": "Visa: 8 visits a quarter; Mastercard: 6 visits a quarter (primary cardholder)",
+    "loungeInternational": "2 visits a quarter (primary cardholder)",
+    "fuelWaiver": "1% surcharge waiver on transactions of ₹400 to ₹5,000, up to ₹400 per statement month",
+    "forexMarkup": "3.5%",
+    "interestRate": "3.75% a month (55.55% a year)",
+    "eligibility": "Age 18 to 70 and resident in India. No minimum income published for this card.",
+    "otherBenefits": [
+      "1,500 EDGE Miles on completing each card year (not on fee-free cards)",
+      "No joining or annual fee for customers with a Burgundy savings account opened on or after 1 July 2026",
+      "Lost card cover of ₹10 lakh",
+      "Restaurant discounts through Axis Dining Delights",
+      "Wednesday offers: up to 15% off on MakeMyTrip, 10% on Swiggy, and 10% up to ₹1,000 on Tira"
+    ],
+    "recentChanges": [
+      {
+        "date": "2026-09-01",
+        "change": "Welcome miles on new cards are credited within 60 days, up from 7"
+      },
+      {
+        "date": "2026-08-21",
+        "change": "Fee on rupee payments to foreign merchants rose from 1.5% to 3.5%; late fee is ₹1,300 on dues above ₹50,000; gift cards became a separate excluded category"
+      },
+      {
+        "date": "2026-07-01",
+        "change": "Fee-free card offered only with Burgundy savings accounts opened on or after this date"
+      },
+      {
+        "date": "2025-10-01",
+        "change": "Miles can be forfeited 30 days after the card is closed or once dues are more than 90 days late"
+      },
+      {
+        "date": "2025-06-20",
+        "change": "Excluded spends are identified by spend category instead of merchant code"
+      }
+    ],
+    "officialUrl": "https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card",
+    "sources": [
+      "https://www.axis.bank.in/cards/credit-card/axis-horizon-credit-card",
+      "https://www.axis.bank.in/cards/credit-card",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-horizon-credit-card.pdf",
+      "https://www.axis.bank.in/docs/default-source/default-document-library/revision-terms-and-conditions-horizon-credit-card.pdf",
+      "https://campaign.axis.bank.in/generic/terms-and-conditions-generic-all.pdf"
+    ],
+    "unverified": [
+      "feeWaiver: no spend-based waiver is published for this card; the Burgundy account route is under otherBenefits",
+      "redemption: partner transfer ratios change by partner; review sites report 1:1 for most and 2:1 for some, which was not confirmed on Axis's site",
+      "recentChanges: the Horizon notice dates the August 2026 changes 21 August; Axis's general notice says 28 August",
+      "otherBenefits: the product page doesn't say when anniversary miles start; the terms start them from the second anniversary year",
+      "eligibility: minimum income is not published"
+    ]
+  },
+  {
+    "slug": "indianoil-kotak",
+    "name": "IndianOil Kotak Credit Card",
+    "bank": "Kotak Mahindra Bank",
+    "network": [
+      "RuPay"
+    ],
+    "status": "open",
+    "joiningFee": 449,
+    "annualFee": 449,
+    "feeWaiver": "Annual fee waived on ₹1.5 lakh retail spend in a year from 1 January 2027 (₹50,000 until 31 December 2026)",
+    "welcomeBenefit": "1,000 points on a single transaction of ₹500 or more within 30 days; only on cards with a joining fee",
+    "rewards": [
+      {
+        "category": "Fuel at IndianOil pumps (not UPI)",
+        "rate": "24 points per ₹150 (4%)",
+        "cap": "1,200 points per statement cycle"
+      },
+      {
+        "category": "Groceries and dining",
+        "rate": "12 points per ₹150 (2%)",
+        "cap": "800 points per statement cycle"
+      },
+      {
+        "category": "Other eligible spends",
+        "rate": "3 points per ₹150 (0.5%)",
+        "cap": "No cap"
+      },
+      {
+        "category": "UPI payments with the card, any category",
+        "rate": "3 points per ₹150 (0.5%)",
+        "cap": "No cap stated"
+      }
+    ],
+    "rewardExclusions": [
+      "Cash advances and cash withdrawals",
+      "EMI transactions",
+      "Balance transfers and personal loans",
+      "Demand drafts",
+      "Fees and charges",
+      "Amounts under ₹150 and leftover amounts below the next ₹150"
+    ],
+    "pointValue": "₹0.25 per point in the rewards catalogue, ₹0.20 as cashback",
+    "redemption": "Kotak Rewards portal, or as cashback through customer care (minimum 2,000 points); ₹99 plus GST per redemption from 10 January 2027",
+    "loungeDomestic": null,
+    "loungeInternational": null,
+    "fuelWaiver": "1% surcharge waiver at IndianOil pumps on transactions of ₹100 to ₹5,000, up to ₹100 per statement cycle (not on UPI)",
+    "forexMarkup": "3.5%",
+    "interestRate": "3.75% a month (45% a year)",
+    "eligibility": "Age 18 to 60 and resident in India. No minimum income published for this card.",
+    "otherBenefits": [
+      "Free add-on card",
+      "Concierge service on the RuPay variant",
+      "Exempt from Kotak's 1% fee on high fuel spends"
+    ],
+    "recentChanges": [
+      {
+        "date": "2027-01-10",
+        "change": "₹99 plus GST fee on each points redemption, and a 1% fee on toll spends above ₹25,000 and on railway spends above ₹25,000 per statement cycle"
+      },
+      {
+        "date": "2027-01-10",
+        "change": "Rent, wallet, utility, education, railway, toll, gaming, agricultural, contractor and B2B spends stop counting towards the annual fee waiver"
+      },
+      {
+        "date": "2027-01-01",
+        "change": "Spend needed for the annual fee waiver rises from ₹50,000 to ₹1.5 lakh a year"
+      },
+      {
+        "date": "2025-06-01",
+        "change": "Cashback value of a point cut from ₹0.25 to ₹0.20, and interest raised from 3.5% to 3.75% a month"
+      }
+    ],
+    "officialUrl": "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/indian-oil-credit-card.html",
+    "sources": [
+      "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/indian-oil-credit-card.html",
+      "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/indian-oil-credit-card/features.html",
+      "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/indian-oil-credit-card/faqs.html",
+      "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/indian-oil-credit-card/eligibility-criteria.html",
+      "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards.html",
+      "https://www.kotak.bank.in/content/dam/Kotak/files/english-rcas.pdf",
+      "https://www.kotak.bank.in/content/dam/Kotak/gsfcfiles/credit-cards/list-of-mccs-with-respect-to-revised-fees-and-rewards_june_01_2025.pdf",
+      "https://www.livemint.com/money/credit-card-users-alert-check-revised-fees-rewards-and-benefits-across-banks-from-january-2027-heres-what-changes-11797600297516.html",
+      "https://www.financialexpress.com/money/credit-card-changes-in-2027-new-charges-reward-cuts-and-benefits-check-bank-wise-updates-4419324/",
+      "https://www.paisabazaar.com/credit-card/kotak-credit-card-changes/"
+    ],
+    "unverified": [
+      "feeWaiver: Kotak's product page still shows ₹50,000; the ₹1.5 lakh figure from 1 January 2027 is in its fee document and in news reports",
+      "rewardExclusions: Paisabazaar reported in May 2025 that education, wallet, rent, gaming and non-IndianOil fuel spends earn nothing, and that utility, government and insurance spends stop earning above ₹50,000, ₹40,000 and ₹70,000; Kotak lists these categories as restricted, but this card's limits were not found on its site",
+      "rewardExclusions: from 10 January 2027 railway, toll, agricultural, contractor and B2B spends stop earning above a threshold that was not found for this card",
+      "network: RuPay is confirmed; the page's 'RuPay variant only' wording suggests another network may exist",
+      "loungeDomestic and loungeInternational: none listed on the product page",
+      "redemption: point validity was not found for this card",
+      "recentChanges: the June 2025 changes are dated from Paisabazaar; the current values match Kotak's site",
+      "otherBenefits: a ₹250 first-fuel cashback offer is linked on the page, but its end date was not checked, so it is left out"
+    ]
+  }
+]

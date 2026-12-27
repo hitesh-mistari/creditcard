@@ -1,0 +1,506 @@
+[
+  {
+    "slug": "amex-platinum-travel",
+    "name": "American Express Platinum Travel Credit Card",
+    "bank": "American Express Banking Corp. (India)",
+    "network": [
+      "American Express"
+    ],
+    "status": "closed",
+    "joiningFee": 5000,
+    "annualFee": 5000,
+    "feeWaiver": null,
+    "welcomeBenefit": "10,000 Membership Rewards points after paying the first-year fee and spending Rs 15,000 within 90 days.",
+    "rewards": [
+      {
+        "category": "Eligible spends",
+        "rate": "1 point per Rs 50",
+        "cap": null
+      },
+      {
+        "category": "Milestone: Rs 4 lakh in a membership year",
+        "rate": "10,000 points",
+        "cap": "Once per membership year"
+      },
+      {
+        "category": "Milestone: Rs 7 lakh in a membership year",
+        "rate": "Taj Experiences e-gift card worth Rs 20,000",
+        "cap": "Once per membership year"
+      },
+      {
+        "category": "ShopWise e-vouchers",
+        "rate": "Up to 3X points",
+        "cap": null
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel",
+      "Insurance",
+      "Utilities (electricity, water, gas)",
+      "Cash transactions",
+      "EMI chosen on a merchant site or at the terminal"
+    ],
+    "pointValue": "About Rs 0.30 to Rs 0.50 per point on Platinum Travel Collection vouchers (calculated from issuer's voucher rates: Air India 0.30, Taj 0.40, Postcard Hotels 0.50).",
+    "redemption": "Platinum Travel Collection vouchers (Taj: 12,500 points = Rs 5,000 or 25,000 = Rs 10,000; Air India: 20,000 = Rs 6,000 or 40,000 = Rs 12,000; Postcard Hotels: 20,000 = Rs 10,000), airline and hotel transfers, e-vouchers, travel bookings or statement credit. Points do not expire while the card is active.",
+    "loungeDomestic": "2 visits per calendar quarter, only if you met the spend target in the quarter before. Target is Rs 1 lakh a quarter from Oct-Dec 2026 onwards (used for Jan-Mar 2027 visits). It was Rs 70,000 in Jul-Sep 2026 for Oct-Dec 2026 visits.",
+    "loungeInternational": "Free Priority Pass membership, but every visit is charged at the prevailing rate. No free international visits.",
+    "fuelWaiver": "No convenience fee at HPCL for transactions under Rs 5,000. Rs 5,000 and above at HPCL costs 1%. BPCL and IOCL cost 1% (min Rs 10 plus tax); other fuel brands 2.5% (min Rs 10 plus tax).",
+    "forexMarkup": "3.5%",
+    "interestRate": "3.5% a month (42% a year). Rises to 3.99% a month (47.88% a year) after repeated missed minimum payments.",
+    "eligibility": "Age over 18, resident Indian, personal income of Rs 6 lakh a year or more (salaried or self-employed), good credit history. Self-employed: business running over 12 months. Issued to residents of listed cities only (including Delhi NCR, Mumbai, Bengaluru, Chennai, Pune, Hyderabad, Ahmedabad and others).",
+    "otherBenefits": [
+      "Up to 20% off at selected restaurants",
+      "EMI conversion on purchases",
+      "No liability for fraud reported within 3 working days",
+      "Up to 2 free supplementary cards, then Rs 1,500 each"
+    ],
+    "recentChanges": [
+      {
+        "date": "2026-09-10",
+        "change": "Rs 1.9 lakh milestone reportedly removed, and the Rs 7 lakh reward became a Rs 20,000 Taj e-gift card. The current milestones are on the issuer's site; the date and the old milestone come from a third-party site."
+      },
+      {
+        "date": "2026-10-01",
+        "change": "Domestic lounge visits now depend on spend in the previous quarter."
+      },
+      {
+        "date": "2026 (start date not stated by issuer)",
+        "change": "Amex India temporarily stopped taking new card applications during a technology upgrade. Notice still live on 27 Dec 2026, with no reopening date given."
+      },
+      {
+        "date": "2026-11-15",
+        "change": "Points are held separately for each Amex card instead of pooled across cards."
+      },
+      {
+        "date": "2026-11-15",
+        "change": "Milestone spends count from the date a transaction posts. Earning and redeeming pause while a payment is overdue at the next statement."
+      },
+      {
+        "date": "2026-11-15",
+        "change": "Late fee is now based on total amount due, from Rs 500 to Rs 1,250 plus tax."
+      }
+    ],
+    "officialUrl": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+    "sources": [
+      "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+      "https://www.americanexpress.com/in/benefits/platinum-travel-credit-card/",
+      "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/Lending_MITC_English.pdf",
+      "https://www.americanexpress.com/en-in/support/digital/consumer-experience-updates/",
+      "https://pointsfly.ai/blog/amex-membership-rewards-changes"
+    ],
+    "unverified": [
+      "status: closed means applications are paused, described by the issuer as temporary; pause start and reopening dates are not published on the pages checked",
+      "feeWaiver: no spend-based waiver is listed on the product page or MITC",
+      "recentChanges: 10 Sep 2026 date and the removed Rs 1.9 lakh milestone (third-party only)",
+      "transfer partner ratios were not checked on an official page"
+    ]
+  },
+  {
+    "slug": "amex-membership-rewards",
+    "name": "American Express Membership Rewards Credit Card",
+    "bank": "American Express Banking Corp. (India)",
+    "network": [
+      "American Express"
+    ],
+    "status": "closed",
+    "joiningFee": 1000,
+    "annualFee": 4500,
+    "feeWaiver": "Full renewal fee waived if eligible spend reaches Rs 1.5 lakh in the previous membership year. The earlier 50% waiver at Rs 90,000 ended on 15 Nov 2026.",
+    "welcomeBenefit": "4,000 bonus points after paying the first-year fee and spending Rs 15,000 within 90 days.",
+    "rewards": [
+      {
+        "category": "Eligible spends",
+        "rate": "1 point per Rs 50",
+        "cap": null
+      },
+      {
+        "category": "4 transactions of Rs 1,500 or more in a calendar month",
+        "rate": "1,000 bonus points",
+        "cap": "1,000 points a month"
+      },
+      {
+        "category": "Rs 20,000 or more spent in a calendar month (enrolment needed)",
+        "rate": "1,000 bonus points",
+        "cap": "1,000 points a month"
+      },
+      {
+        "category": "First-year renewal",
+        "rate": "5,000 points if the renewal fee is paid (not given if the fee is waived)",
+        "cap": "Once"
+      },
+      {
+        "category": "ShopWise e-vouchers",
+        "rate": "2X points",
+        "cap": null
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel",
+      "Insurance",
+      "Utilities (electricity, water, gas)",
+      "Cash transactions",
+      "EMI chosen on a merchant site or at the terminal"
+    ],
+    "pointValue": "About Rs 0.33 to Rs 0.58 per point on Gold Collection vouchers (calculated from issuer's voucher rates: Amazon and Flipkart 0.33, Taj up to 0.58).",
+    "redemption": "18 Karat (18,000 points) and 24 Karat (24,000 points) Gold Collection vouchers. Examples for 24,000 points: Taj Rs 14,000, Shoppers Stop Rs 10,000, Amazon Rs 8,000. For 18,000 points: Taj Rs 9,000, Amazon Rs 6,000. Points can also go towards the card balance, minimum 1,000 points. Points do not expire.",
+    "loungeDomestic": null,
+    "loungeInternational": null,
+    "fuelWaiver": "No convenience fee at HPCL for transactions under Rs 5,000. Rs 5,000 and above at HPCL costs 1%. BPCL and IOCL cost 1% (min Rs 10 plus tax); other fuel brands 2.5% (min Rs 10 plus tax).",
+    "forexMarkup": "3.5%",
+    "interestRate": "3.5% a month (42% a year). Rises to 3.99% a month (47.88% a year) after repeated missed minimum payments.",
+    "eligibility": "Age over 18, resident Indian, personal income of Rs 4.5 lakh a year or more if employed, or Rs 6 lakh if self-employed, good credit history. Self-employed: business running over 12 months. Issued to residents of listed cities only (including Delhi NCR, Mumbai, Bengaluru, Chennai, Pune, Hyderabad, Ahmedabad and others).",
+    "otherBenefits": [
+      "Up to 20% off at selected restaurants",
+      "EMI conversion on purchases",
+      "Zero lost card liability cover",
+      "Up to 2 free supplementary cards, then Rs 1,500 each"
+    ],
+    "recentChanges": [
+      {
+        "date": "2026-11-15",
+        "change": "50% renewal fee waiver at Rs 90,000 yearly spend withdrawn. Full waiver at Rs 1.5 lakh stays."
+      },
+      {
+        "date": "2026 (start date not stated by issuer)",
+        "change": "Amex India temporarily stopped taking new card applications during a technology upgrade. Notice still live on 27 Dec 2026, with no reopening date given."
+      },
+      {
+        "date": "2026-11-15",
+        "change": "Points are held separately for each Amex card instead of pooled across cards."
+      },
+      {
+        "date": "2026-11-15",
+        "change": "Milestone spends count from the date a transaction posts. Earning and redeeming pause while a payment is overdue at the next statement."
+      },
+      {
+        "date": "2026-11-15",
+        "change": "Late fee is now based on total amount due, from Rs 500 to Rs 1,250 plus tax."
+      }
+    ],
+    "officialUrl": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
+    "sources": [
+      "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
+      "https://www.americanexpress.com/in/benefits/membership-rewards-card/index.html",
+      "https://www.americanexpress.com/content/dam/amex/en-in/benefits/MRCCSBFWTnCs.pdf",
+      "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/Lending_MITC_English.pdf",
+      "https://www.americanexpress.com/en-in/support/digital/consumer-experience-updates/"
+    ],
+    "unverified": [
+      "status: closed means applications are paused, described by the issuer as temporary; pause start and reopening dates are not published on the pages checked",
+      "loungeDomestic and loungeInternational: no lounge benefit is listed on the issuer pages checked",
+      "transfer partner ratios were not checked on an official page"
+    ]
+  },
+  {
+    "slug": "idfc-first-wealth",
+    "name": "IDFC FIRST Wealth Credit Card",
+    "bank": "IDFC FIRST Bank",
+    "network": [
+      "Visa"
+    ],
+    "status": "open",
+    "joiningFee": 0,
+    "annualFee": 0,
+    "feeWaiver": "Not needed: lifetime free.",
+    "welcomeBenefit": "Rs 500 voucher for spending Rs 5,000 within 30 days of card generation, plus 5% cashback up to Rs 1,000 on the first EMI transaction within 30 days.",
+    "rewards": [
+      {
+        "category": "Dining, travel and international",
+        "rate": "10 points per Rs 200",
+        "cap": "Only on spends up to your credit limit in a billing cycle"
+      },
+      {
+        "category": "Spends on your birthday",
+        "rate": "10 points per Rs 200 (some categories excluded)",
+        "cap": "Only on spends up to your credit limit in a billing cycle"
+      },
+      {
+        "category": "Other eligible online and offline spends",
+        "rate": "3 points per Rs 200",
+        "cap": "Only on spends up to your credit limit in a billing cycle"
+      },
+      {
+        "category": "Rent, government, wallet load and education",
+        "rate": "3 points per Rs 200",
+        "cap": null
+      },
+      {
+        "category": "Insurance, utilities, railway and FASTag",
+        "rate": "1 point per Rs 200",
+        "cap": null
+      },
+      {
+        "category": "Hotels booked in the bank's app",
+        "rate": "20% bonus points on top of base points",
+        "cap": "8,000 bonus points a month, shared with flights"
+      },
+      {
+        "category": "Flights booked in the bank's app",
+        "rate": "10% bonus points on top of base points",
+        "cap": "8,000 bonus points a month, shared with hotels"
+      },
+      {
+        "category": "UPI through the linked FIRST Digital RuPay card",
+        "rate": "3 points per Rs 200 on transactions above Rs 2,000; 1 point per Rs 200 up to Rs 2,000",
+        "cap": null
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel",
+      "EMI transactions",
+      "Fees, charges and GST",
+      "Loan on card",
+      "Balance transfer",
+      "Cash withdrawals",
+      "Transactions below Rs 200"
+    ],
+    "pointValue": "Rs 0.25 per point",
+    "redemption": "Pay with points online or in store, or on the bank's rewards site. Travel bookings in the app can be up to 70% points, capped at 1 lakh points a month and 2 lakh a year. Fee of Rs 99 plus GST per redemption. Points last 24 months.",
+    "loungeDomestic": "1 visit per quarter to lounges at Indian airports. Needs Rs 20,000 spend in the previous calendar month. Shared with add-on cards.",
+    "loungeInternational": "1 visit per quarter to lounges outside India using a DreamFolks card. Needs Rs 20,000 spend in the previous calendar month. Shared with add-on cards.",
+    "fuelWaiver": "1% surcharge waiver on fuel transactions of Rs 200 to Rs 5,000, up to Rs 300 per statement cycle. A 1% fee applies to all fuel spend if it passes Rs 30,000 in a cycle.",
+    "forexMarkup": "0%",
+    "interestRate": "8.5% to 46.2% a year, set per customer. Overdue rate is 47.88% a year.",
+    "eligibility": "Annual income of Rs 36 lakh or more.",
+    "otherBenefits": [
+      "Railway lounges: up to 4 visits per quarter after Rs 20,000 spend in the previous month",
+      "1 golf round or lesson per quarter after Rs 20,000 spend in a statement cycle",
+      "Up to Rs 250 off the second movie ticket on District, twice a month, after Rs 20,000 spend in the previous month",
+      "Trip cancellation cover up to Rs 10,000",
+      "Travel insurance up to USD 1,200 and air accident cover of Rs 1 crore when the ticket is bought on the card",
+      "Interest-free cash withdrawals up to 45 days, Rs 199 plus GST each",
+      "Roadside assistance, up to 4 times a year"
+    ],
+    "recentChanges": [
+      {
+        "date": "2026-01-18",
+        "change": "Points now earned per Rs 200 instead of Rs 150 (old rate and date from third-party reports)."
+      },
+      {
+        "date": "2026-04-01",
+        "change": "Lounge access cut to 1 Indian and 1 global visit per quarter, with Rs 20,000 spend in the month before (limits confirmed by the bank; date from third-party reports)."
+      },
+      {
+        "date": "2026-06-18",
+        "change": "10X limited to dining, travel, international and birthday spends; points now expire after 24 months; movie offer needs Rs 20,000 spend in the previous month (terms confirmed by the bank; bank page gives this date only for the movie rule)."
+      },
+      {
+        "date": "2026-09-09",
+        "change": "Bank announced zero forex markup on all its credit cards. It was 1.5% on this card before, per third-party reports."
+      },
+      {
+        "date": "2026-09-13",
+        "change": "Bank reversed its plan to stop points on international spends. Points continue along with zero markup."
+      }
+    ],
+    "officialUrl": "https://www.idfcfirst.bank.in/credit-card/wealth",
+    "sources": [
+      "https://www.idfcfirst.bank.in/credit-card/wealth",
+      "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/Wealth-CC-Rewards-Structure-TnC-28-05-25-copy.pdf",
+      "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/MITC-Document-Customer.pdf",
+      "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Wealth-Privileges.pdf",
+      "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/Credit-Card-Communication-13-Sep-26.pdf",
+      "https://backtothepoints.com/blog/idfc-first-credit-card-devaluation"
+    ],
+    "unverified": [
+      "recentChanges: old earn rate, old 1.5% markup, and the 18 Jan and 1 Apr 2026 dates (third-party only)",
+      "railway lounge count: bank terms and the main page text say 4 per quarter, one FAQ on the same page says 4 a year",
+      "rewards on international spends: a third-party site still says these stopped on 26 Oct 2026, but the bank's 13 Sep notice and current page say 10X applies",
+      "minimum age not found on the pages checked"
+    ]
+  },
+  {
+    "slug": "scapia-federal",
+    "name": "Scapia Federal Credit Card",
+    "bank": "Federal Bank",
+    "network": [
+      "Visa",
+      "RuPay"
+    ],
+    "status": "open",
+    "joiningFee": 0,
+    "annualFee": 0,
+    "feeWaiver": "Not needed: no joining or annual fee.",
+    "welcomeBenefit": null,
+    "rewards": [
+      {
+        "category": "Eligible spends on the Visa card (Rs 20 or more)",
+        "rate": "10% in Scapia coins (worth about 2%)",
+        "cap": null
+      },
+      {
+        "category": "Eligible UPI, online and offline spends on the RuPay card (Rs 500 or more)",
+        "rate": "5% in Scapia coins (worth about 1%)",
+        "cap": null
+      },
+      {
+        "category": "Travel booked in the Scapia app",
+        "rate": "20% in Scapia coins (worth about 4%)",
+        "cap": null
+      }
+    ],
+    "rewardExclusions": [
+      "Foreign currency transactions",
+      "Fuel",
+      "Rent",
+      "Wallet loads",
+      "Insurance",
+      "Utility, telecom and cable",
+      "Education and school fees",
+      "Government services",
+      "Gift cards",
+      "EMI transactions",
+      "Cash withdrawals and money transfers",
+      "Credit card repayments",
+      "Crypto and digital assets",
+      "Some business services"
+    ],
+    "pointValue": "Rs 0.20 per coin (5 coins = Rs 1)",
+    "redemption": "Use coins in the Scapia app for flights, hotels, buses and other bookings, up to 100% of the price. Card rewards turn into coins on the statement date. Coins last 36 months.",
+    "loungeDomestic": "Unlimited visits after spending Rs 20,000 in a billing cycle, active in the next cycle. Cardholder only; add-on holders must meet the spend themselves.",
+    "loungeInternational": "No free international lounge visits listed. Up to Rs 2,000 back in coins on dining or duty-free at international terminals in India after a qualifying international flight booking in the app.",
+    "fuelWaiver": "1% surcharge waiver on fuel transactions up to Rs 5,000, up to Rs 500 a month. A 1% fee plus GST applies when monthly fuel spend passes Rs 50,000.",
+    "forexMarkup": "0%",
+    "interestRate": "3.75% a month (45% a year)",
+    "eligibility": "Resident Indian, age 21 to 65 if salaried or 25 to 65 if self-employed. Other checks follow the bank's own policy.",
+    "otherBenefits": [
+      "Choose dining, shopping or spa at domestic airports instead of the lounge, with up to Rs 1,000 back in coins, after the same Rs 20,000 spend",
+      "No-cost EMI on travel booked in the app (processing fee still applies)",
+      "Up to 3 add-on cards with no fee",
+      "Visa and RuPay cards share one credit limit"
+    ],
+    "recentChanges": [
+      {
+        "date": "2026-02-27",
+        "change": "Domestic lounge access now needs Rs 20,000 monthly spend across Visa and RuPay. Before, it was Rs 10,000 on Visa or Rs 15,000 on RuPay."
+      },
+      {
+        "date": "2026-02-27",
+        "change": "Insurance, utility, telecom and cable spends stopped earning rewards."
+      },
+      {
+        "date": "2026-12-08",
+        "change": "Latest fee document (version 13) lowers the starting rate for post-purchase EMI from 14% to 11.88% a year. Joining, annual and forex fees stay at nil."
+      }
+    ],
+    "officialUrl": "https://www.federal.bank.in/scapia",
+    "sources": [
+      "https://www.federal.bank.in/scapia",
+      "https://www.federal.bank.in/documents/d/guest/scapia_mitc-v13-08_12_26",
+      "https://www.federal.bank.in/documents/d/guest/mitc-v12-12_11_26",
+      "https://www.federal.bank.in/documents/d/guest/cardholder-agreement-v14-23_10_2026_final",
+      "https://www.federal.bank.in/documents/d/guest/scapia-federal-credit-card-tnc-v4-21_04_25",
+      "https://www.scapia.cards/",
+      "https://www.scapia.cards/blog/the-scapia-federal-credit-card-everything-you-need-to-know"
+    ],
+    "unverified": [
+      "welcomeBenefit: none found on the pages checked",
+      "utility and telecom rewards: the bank excludes them fully from 27 Feb 2026, while a May 2026 Scapia blog still says only above Rs 20,000 a month; the bank version is used here",
+      "international terminal benefit: Scapia home page says it unlocks with a Rs 40,000 booking, its May 2026 blog says Rs 50,000"
+    ]
+  },
+  {
+    "slug": "ixigo-au",
+    "name": "ixigo AU Credit Card",
+    "bank": "AU Small Finance Bank",
+    "network": [
+      "Visa",
+      "RuPay"
+    ],
+    "status": "open",
+    "joiningFee": 0,
+    "annualFee": 0,
+    "feeWaiver": "Not needed: issued as lifetime free. The bank calls this a limited period offer.",
+    "welcomeBenefit": "1,000 reward points and Rs 1,000 ixigo money after the first transaction within 30 days of card issue. ixigo money is valid for 90 days.",
+    "rewards": [
+      {
+        "category": "Online, offline and UPI spends (UPI on RuPay only)",
+        "rate": "5 points per Rs 200",
+        "cap": "10,000 points per statement cycle"
+      },
+      {
+        "category": "Milestone: Rs 75,000 or more in a calendar quarter",
+        "rate": "5,000 bonus points",
+        "cap": "Once per quarter"
+      },
+      {
+        "category": "Utility and telecom",
+        "rate": "1 point per Rs 100",
+        "cap": null
+      },
+      {
+        "category": "Insurance",
+        "rate": "1 point per Rs 100",
+        "cap": "100 points per transaction"
+      }
+    ],
+    "rewardExclusions": [
+      "International transactions",
+      "Fuel",
+      "Rent",
+      "Education",
+      "Government and tax payments",
+      "BBPS bill payments",
+      "EMI transactions",
+      "Wallet loads",
+      "Cash advances",
+      "Jewellery"
+    ],
+    "pointValue": null,
+    "redemption": "Convert to ixigo money or redeem in the ixigo or AU 0101 app for travel, vouchers, shopping and recharges. Minimum 200 points and a fee of Rs 99 plus GST per redemption. Points last 2 years.",
+    "loungeDomestic": "2 airport visits per calendar quarter (8 a year) after Rs 50,000 net retail spend in the previous quarter. Primary cardholder only.",
+    "loungeInternational": "1 visit a year with Priority Pass, issued on request. ixigo says this is for the Visa version only. Priority Pass visits inside India or beyond the free visit cost USD 35 plus tax.",
+    "fuelWaiver": "1% surcharge waiver on fuel transactions of Rs 400 to Rs 5,000, up to Rs 250 per statement month. A 1% fee can apply to high fuel spend.",
+    "forexMarkup": "0% (RuPay version is for domestic use)",
+    "interestRate": "3.75% a month (45% a year)",
+    "eligibility": "Resident Indian registered on ixigo, age 21 to 60 if salaried or 25 to 65 if self-employed.",
+    "otherBenefits": [
+      "10% off flights and hotels on ixigo, up to Rs 3,000 each",
+      "10% off buses on ixigo, up to Rs 300",
+      "No payment gateway fee on train bookings, twice a month each on ixigo Trains and ConfirmTkt",
+      "8 railway lounge visits a year (2 per quarter)",
+      "Credit shield of Rs 1.5 lakh",
+      "Up to 3 free add-on cards",
+      "RuPay version: concierge and accidental death travel cover up to Rs 2 lakh"
+    ],
+    "recentChanges": [
+      {
+        "date": "2026-04-13",
+        "change": "Flat 5 points per Rs 200 on online, offline and UPI spends. Reports call this a cut from a higher earlier rate."
+      },
+      {
+        "date": "2026-04-13",
+        "change": "Domestic airport lounge visits now need Rs 50,000 spend in the previous calendar quarter."
+      },
+      {
+        "date": "2026-04-13",
+        "change": "5,000-point bonus for Rs 75,000 quarterly spend added (benefit confirmed by the bank; start date from third-party reports)."
+      },
+      {
+        "date": "2026-07-01",
+        "change": "Bank tightened its fuel fee: 1% can apply if a single fuel transaction passes Rs 10,000 or monthly fuel spend passes Rs 25,000."
+      }
+    ],
+    "officialUrl": "https://www.au.bank.in/personal-banking/credit-cards/ixigo-au-credit-card",
+    "sources": [
+      "https://www.au.bank.in/personal-banking/credit-cards/ixigo-au-credit-card",
+      "https://www.au.bank.in/pdfs/revision-of-ixigo-au-credit-card-usage-tnc_Lounge.pdf",
+      "https://www.au.bank.in/pdf/credit-card/revision-of-ixigo-au-credit-card-usage-tnc.pdf",
+      "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
+      "https://www.ixigo.com/travel-credit-card",
+      "https://www.ixigo.com/travel-credit-card/rewards-and-benefits",
+      "https://www.ixigo.com/travel-credit-card/lounge-access",
+      "https://www.ixigo.com/travel-credit-card/compare-visa-rupay"
+    ],
+    "unverified": [
+      "pointValue: no rupee value per point found on official pages. The bank's '2.5% rewards' means 5 points per Rs 200, not 2.5% cash value",
+      "utility, telecom and insurance rates come from the bank's Dec 2024 notice, still linked on its page; not restated after the April 2026 change",
+      "exclusions for fuel, EMI, wallet, cash advance and jewellery come from ixigo's site, not the bank's",
+      "interestRate: bank fee document (1 Dec 2026) says 3.75% a month, ixigo's site says up to 3.49%; the bank figure is used",
+      "loungeInternational: the Visa-only limit is stated by ixigo, not by the bank",
+      "railway lounge: ixigo says a previous-quarter spend is needed, the bank lists no spend condition",
+      "recentChanges: earlier earn rate and milestone start date (third-party only)",
+      "minimum income is not published"
+    ]
+  }
+]

@@ -1,0 +1,481 @@
+[
+  {
+    "slug": "sbi-cashback",
+    "name": "Cashback SBI Card",
+    "bank": "SBI Card",
+    "network": [
+      "Visa"
+    ],
+    "status": "open",
+    "joiningFee": 999,
+    "annualFee": 999,
+    "feeWaiver": "Renewal fee reversed on ₹2 lakh spend in the previous year",
+    "welcomeBenefit": null,
+    "rewards": [
+      {
+        "category": "Online spends (any merchant, exclusions apply)",
+        "rate": "5% cashback",
+        "cap": "₹2,000 per statement cycle"
+      },
+      {
+        "category": "Offline spends",
+        "rate": "1% cashback",
+        "cap": "₹2,000 per statement cycle"
+      },
+      {
+        "category": "All cashback combined",
+        "rate": "Overall limit",
+        "cap": "₹4,000 per statement cycle"
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel",
+      "Wallet loads",
+      "Rent and property management",
+      "Jewellery",
+      "School and education services (includes some book and stationery merchant codes)",
+      "Utilities and telecom",
+      "Insurance",
+      "Gift, card and novelty shops",
+      "Railways",
+      "Quasi-cash and financial institutions",
+      "Digital gaming",
+      "Tolls",
+      "Government payments",
+      "Merchant EMI and Flexipay EMI",
+      "Standing instructions and bill payments on SBI Card platforms",
+      "Cash advances and balance transfers",
+      "Transactions under ₹100"
+    ],
+    "pointValue": "Not a points card; cashback is paid in rupees",
+    "redemption": "Credited automatically within two working days of the next statement",
+    "loungeDomestic": null,
+    "loungeInternational": null,
+    "fuelWaiver": "1% surcharge waiver on transactions of ₹500 to ₹3,000, up to ₹100 per statement cycle",
+    "forexMarkup": "3.5%",
+    "interestRate": "Up to 3.75% a month (45% a year)",
+    "eligibility": "Age 21 or over if salaried, over 25 if self-employed; stable income and good credit score (750+ preferred); must live in a serviced location. No minimum income published for this card.",
+    "otherBenefits": [
+      "Free add-on cards",
+      "Cashback is rounded down on each transaction"
+    ],
+    "recentChanges": [
+      {
+        "date": "2026-12-01",
+        "change": "All SBI cards: 1% fee on total fuel spend if it passes ₹50,000 in a billing cycle, and 1% on each transport payment above ₹30,000"
+      },
+      {
+        "date": "2026-05-01",
+        "change": "All SBI cards: late fee is ₹100 on dues over ₹100 up to ₹500, and ₹500 on dues over ₹500 up to ₹1,000"
+      },
+      {
+        "date": "2026-04-01",
+        "change": "Cashback capped at ₹4,000 per statement cycle (₹2,000 online and ₹2,000 offline); gaming, tolls and government payments stopped earning"
+      },
+      {
+        "date": "2025-11-01",
+        "change": "All SBI cards: 1% fee on education payments through third-party apps and on wallet loads above ₹1,000"
+      }
+    ],
+    "officialUrl": "https://www.sbicard.com/en/personal/credit-cards/cashback-sbi-card.html",
+    "sources": [
+      "https://www.sbicard.com/en/personal/credit-cards/cashback-sbi-card.html",
+      "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/cashback-revised.pdf",
+      "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/cashback-tnc-ekit.pdf",
+      "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+      "https://www.sbicard.com/en/customer-notices.page",
+      "https://www.sbicard.com/en/personal/credit-cards.html"
+    ],
+    "unverified": [
+      "loungeDomestic and loungeInternational: the page's search description mentions lounge access, but no lounge benefit appears in the page body or terms; third-party sites say there is none",
+      "welcomeBenefit: none listed on the product page",
+      "network: Visa is named in the card terms; the same booklet's generic logo list also shows RuPay, Mastercard and American Express, which could not be confirmed as issued",
+      "eligibility: SBI Card's own cards page gives two upper age limits (60 and 70), so none is stated; card-specific minimum income is not published"
+    ]
+  },
+  {
+    "slug": "sbi-simplyclick",
+    "name": "SimplyCLICK SBI Card",
+    "bank": "SBI Card",
+    "network": [
+      "Visa",
+      "Mastercard"
+    ],
+    "status": "open",
+    "joiningFee": 499,
+    "annualFee": 499,
+    "feeWaiver": "Renewal fee reversed on ₹1 lakh spend in the previous year",
+    "welcomeBenefit": "₹500 Amazon gift card after paying the first annual fee",
+    "rewards": [
+      {
+        "category": "Online at partners: Apollo 24/7, BookMyShow, Cleartrip, Domino's, IGP, Myntra, Netmeds, Swiggy, Tata CLiQ, Yatra, and GyFTR's SimplyCLICK portal",
+        "rate": "10 points per ₹100",
+        "cap": "No cap"
+      },
+      {
+        "category": "Other online spends",
+        "rate": "5 points per ₹100",
+        "cap": "10,000 points a month, then 1 point per ₹100"
+      },
+      {
+        "category": "All other eligible spends",
+        "rate": "1 point per ₹100",
+        "cap": null
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel",
+      "Wallet loads",
+      "Rent",
+      "Government payments",
+      "Digital gaming",
+      "EMI and Flexipay",
+      "Cash advances and balance transfers"
+    ],
+    "pointValue": "4 points = ₹1 (₹0.25 a point)",
+    "redemption": "Vouchers and products from the rewards catalogue; ₹99 plus tax on physical items. Points last 24 months. Statement credit is unclear, see unverified.",
+    "loungeDomestic": null,
+    "loungeInternational": null,
+    "fuelWaiver": "1% surcharge waiver on transactions of ₹500 to ₹3,000, up to ₹100 per statement cycle",
+    "forexMarkup": "3.5%",
+    "interestRate": "Up to 3.75% a month (45% a year)",
+    "eligibility": "Age 21 or over if salaried, over 25 if self-employed; stable income and good credit score (750+ preferred); must live in a serviced location. No minimum income published for this card.",
+    "otherBenefits": [
+      "₹2,000 Cleartrip or Yatra e-voucher at ₹1 lakh annual online spend, and another at ₹2 lakh",
+      "Free add-on cards",
+      "Partner 10X applies to rupee payments only; Cleartrip and Yatra bookings through affiliate links do not get it"
+    ],
+    "recentChanges": [
+      {
+        "date": "2026-12-01",
+        "change": "All SBI cards: 1% fee on total fuel spend if it passes ₹50,000 in a billing cycle, and 1% on each transport payment above ₹30,000"
+      },
+      {
+        "date": "2026-05-01",
+        "change": "All SBI cards: late fee is ₹100 on dues over ₹100 up to ₹500, and ₹500 on dues over ₹500 up to ₹1,000"
+      },
+      {
+        "date": "2026-04-01",
+        "change": "Where points can be taken as statement credit, it is in multiples of 4,000 points, up to 60,000 points a month"
+      },
+      {
+        "date": "2026-03-20",
+        "change": "Tata CLiQ added as a 10X partner"
+      },
+      {
+        "date": "2025-11-01",
+        "change": "All SBI cards: 1% fee on education payments through third-party apps and on wallet loads above ₹1,000"
+      },
+      {
+        "date": "2025-08-01",
+        "change": "Swiggy back at 10X and GyFTR added as a 10X partner"
+      },
+      {
+        "date": "2025-04-01",
+        "change": "Swiggy cut from 10X to 5X (later reversed)"
+      },
+      {
+        "date": "2025-02-10",
+        "change": "IGP added as a 10X partner"
+      }
+    ],
+    "officialUrl": "https://www.sbicard.com/en/personal/credit-cards/simplyclick-sbi-card.html",
+    "sources": [
+      "https://www.sbicard.com/en/personal/credit-cards/simplyclick-sbi-card.html",
+      "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/value-savings/simplyclick/simplyclick-sbi-card-rp-tnc.pdf",
+      "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/SimplyClick-TnC.pdf",
+      "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/Shop-Smile-TC-updated.pdf",
+      "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+      "https://www.sbicard.com/en/customer-notices.page",
+      "https://www.sbicard.com/en/personal/credit-cards.html"
+    ],
+    "unverified": [
+      "redemption: the card's September 2025 terms say points cannot pay the card bill, while SBI Card's general rewards terms allow statement credit without excluding this card",
+      "loungeDomestic and loungeInternational: none listed on the product page; third-party sites say there is none",
+      "network: inferred from the page's Visa/Mastercard acceptance wording",
+      "eligibility: SBI Card's own cards page gives two upper age limits (60 and 70), so none is stated; card-specific minimum income is not published"
+    ]
+  },
+  {
+    "slug": "bpcl-sbi-octane",
+    "name": "BPCL SBI Card OCTANE",
+    "bank": "SBI Card",
+    "network": [
+      "Visa",
+      "RuPay"
+    ],
+    "status": "open",
+    "joiningFee": 1499,
+    "annualFee": 1499,
+    "feeWaiver": "Renewal fee reversed on ₹2 lakh spend in the previous year",
+    "welcomeBenefit": "6,000 points (worth ₹1,500) within 30 days of paying the annual fee",
+    "rewards": [
+      {
+        "category": "BPCL fuel and lubricants",
+        "rate": "25 points per ₹100 (6.25% back; 7.25% with the surcharge waiver)",
+        "cap": "2,500 points per billing cycle, reached at ₹10,000 spend"
+      },
+      {
+        "category": "Bharat Gas website and app",
+        "rate": "25 points per ₹100",
+        "cap": "500 points per billing cycle"
+      },
+      {
+        "category": "Dining, groceries, department stores and movies",
+        "rate": "10 points per ₹100",
+        "cap": "7,500 points a month"
+      },
+      {
+        "category": "Other retail spends",
+        "rate": "1 point per ₹100",
+        "cap": null
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel at non-BPCL pumps",
+      "BPCL fuel paid by UPI on the RuPay card",
+      "Wallet loads",
+      "Rent",
+      "Merchant EMI and Flexipay",
+      "Cash advances and balance transfers"
+    ],
+    "pointValue": "4 points = ₹1 (₹0.25 a point)",
+    "redemption": "Instantly for fuel at select BPCL pumps with no minimum, as BPCL vouchers, or from the Shop & Smile catalogue; not as statement credit. Points last 24 months.",
+    "loungeDomestic": "4 visits a calendar year, max 1 a quarter, at SBI Card's Set A lounges (16 listed)",
+    "loungeInternational": null,
+    "fuelWaiver": "1% surcharge waiver at BPCL pumps on transactions up to ₹4,000, max ₹100 per statement cycle; not on UPI payments",
+    "forexMarkup": "3.5%",
+    "interestRate": "Up to 3.75% a month (45% a year)",
+    "eligibility": "Age 21 or over if salaried, over 25 if self-employed; stable income and good credit score (750+ preferred); must live in a serviced location. No minimum income published for this card.",
+    "otherBenefits": [
+      "₹2,000 e-voucher (Aditya Birla Fashion, Yatra or Bata/Hush Puppies) at ₹3 lakh annual spend",
+      "₹1 lakh fraud liability cover",
+      "Free add-on cards"
+    ],
+    "recentChanges": [
+      {
+        "date": "2026-12-01",
+        "change": "All SBI cards: 1% fee on total fuel spend if it passes ₹50,000 in a billing cycle, and 1% on each transport payment above ₹30,000"
+      },
+      {
+        "date": "2026-05-01",
+        "change": "All SBI cards: late fee is ₹100 on dues over ₹100 up to ₹500, and ₹500 on dues over ₹500 up to ₹1,000"
+      },
+      {
+        "date": "2026-01-10",
+        "change": "Domestic lounge access moved to the shorter Set A lounge list"
+      },
+      {
+        "date": "2025-11-01",
+        "change": "All SBI cards: 1% fee on education payments through third-party apps and on wallet loads above ₹1,000"
+      }
+    ],
+    "officialUrl": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html",
+    "sources": [
+      "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html",
+      "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/BPCLOctanetnc.pdf",
+      "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/Shop-Smile-TC-updated.pdf",
+      "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/loungebenefits.pdf",
+      "https://www.sbicard.com/en/personal/benefits/airport-lounge-access.page",
+      "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+      "https://www.sbicard.com/en/customer-notices.page"
+    ],
+    "unverified": [
+      "rewardExclusions: SBI Card stopped points on government and gaming spends for certain cards, but its card lists would not load, so whether OCTANE is included is unconfirmed",
+      "loungeInternational: none listed on the product page",
+      "eligibility: SBI Card's own cards page gives two upper age limits (60 and 70), so none is stated; card-specific minimum income is not published"
+    ]
+  },
+  {
+    "slug": "sbi-elite",
+    "name": "SBI Card ELITE",
+    "bank": "SBI Card",
+    "network": [
+      "Visa",
+      "Mastercard",
+      "American Express"
+    ],
+    "status": "open",
+    "joiningFee": 4999,
+    "annualFee": 4999,
+    "feeWaiver": "Annual fee reversed on ₹10 lakh spend in the previous year",
+    "welcomeBenefit": "₹5,000 in e-vouchers after paying the fee; use within 6 months",
+    "rewards": [
+      {
+        "category": "Dining, department stores and groceries",
+        "rate": "10 points per ₹100",
+        "cap": "10,000 points a month, then 2 points per ₹100"
+      },
+      {
+        "category": "Other spends, including international",
+        "rate": "2 points per ₹100",
+        "cap": null
+      }
+    ],
+    "rewardExclusions": [
+      "Fuel",
+      "Wallet loads",
+      "Rent",
+      "Government payments",
+      "Digital gaming",
+      "EMI and Flexipay",
+      "Cash advances and balance transfers"
+    ],
+    "pointValue": "4 points = ₹1 (₹0.25 a point)",
+    "redemption": "Statement credit in multiples of 4,000 points, up to 60,000 a month, or catalogue vouchers and products. ₹99 plus tax on statement credit and physical items. Points last 24 months.",
+    "loungeDomestic": "2 visits a quarter",
+    "loungeInternational": "6 Priority Pass visits a calendar year outside India, max 2 a quarter, primary cardholder only; then US$27 plus tax a visit. Priority Pass visits inside India are charged.",
+    "fuelWaiver": "1% surcharge waiver on transactions of ₹500 to ₹4,000, up to ₹250 per statement cycle",
+    "forexMarkup": "1.99%",
+    "interestRate": "Up to 3.75% a month (45% a year)",
+    "eligibility": "Age 21 or over if salaried, over 25 if self-employed; stable income and good credit score (750+ preferred); must live in a serviced location. No minimum income published for this card.",
+    "otherBenefits": [
+      "Movie tickets worth up to ₹6,000 a year on BookMyShow: up to ₹500 off 2 tickets a month, primary card only, convenience fee extra",
+      "Bonus points: 10,000 each at ₹3 lakh and ₹4 lakh annual spend, 15,000 each at ₹5 lakh and ₹8 lakh",
+      "One-year Club ITC Silver membership after a first transaction within 60 days",
+      "Concierge service",
+      "₹1 lakh fraud liability cover",
+      "Free add-on cards"
+    ],
+    "recentChanges": [
+      {
+        "date": "2026-12-01",
+        "change": "All SBI cards: 1% fee on total fuel spend if it passes ₹50,000 in a billing cycle, and 1% on each transport payment above ₹30,000"
+      },
+      {
+        "date": "2026-05-01",
+        "change": "All SBI cards: late fee is ₹100 on dues over ₹100 up to ₹500, and ₹500 on dues over ₹500 up to ₹1,000"
+      },
+      {
+        "date": "2026-04-01",
+        "change": "Where points can be taken as statement credit, it is in multiples of 4,000 points, up to 60,000 points a month"
+      },
+      {
+        "date": "2025-11-01",
+        "change": "All SBI cards: 1% fee on education payments through third-party apps and on wallet loads above ₹1,000"
+      },
+      {
+        "date": "2025-07-15",
+        "change": "Free ₹1 crore air accident cover ended"
+      }
+    ],
+    "officialUrl": "https://www.sbicard.com/en/personal/credit-cards/sbi-card-elite.html",
+    "sources": [
+      "https://www.sbicard.com/en/personal/credit-cards/sbi-card-elite.html",
+      "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/lifestyle/sbi-card-elite/elite-terms-and-conditions-2016.pdf",
+      "https://www.sbicard.com/en/cardholder-agreement.page",
+      "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/Shop-Smile-TC-updated.pdf",
+      "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+      "https://www.sbicard.com/en/customer-notices.page",
+      "https://www.sbicard.com/en/personal/credit-cards.html",
+      "https://in.bookmyshow.com/offers/sbi-inr-500-off-on-signature-credit-card/SBI0613",
+      "https://backtothepoints.com/blog/sbi-card-devaluation"
+    ],
+    "unverified": [
+      "rewardExclusions: rent, government and gaming exclusions apply to listed SBI cards; ELITE's place on those lists comes from backtothepoints.com because SBI Card's lists would not load",
+      "otherBenefits, movie tickets: BookMyShow's linked offer page shows an August 2024 expiry and says American Express ELITE cards are not eligible; SBI Card's page still lists the benefit",
+      "eligibility: SBI Card's own cards page gives two upper age limits (60 and 70), so none is stated; card-specific minimum income is not published"
+    ]
+  },
+  {
+    "slug": "hsbc-live-plus",
+    "name": "HSBC Live+ Credit Card",
+    "bank": "HSBC India",
+    "network": [
+      "Visa"
+    ],
+    "status": "open",
+    "joiningFee": 999,
+    "annualFee": 999,
+    "feeWaiver": "Annual fee reversed if yearly spend goes over ₹2 lakh",
+    "welcomeBenefit": "₹1,000 cashback for using the HSBC India app and spending ₹25,000 in the first 30 days (apply by 31 December 2026); ₹250 Amazon voucher for applying online with video verification",
+    "rewards": [
+      {
+        "category": "Dining, food delivery, groceries, shopping and utilities",
+        "rate": "10% cashback",
+        "cap": "₹1,200 a month across all these categories; HSBC's example pays nothing on spend past the cap"
+      },
+      {
+        "category": "Amazon, Flipkart and Myntra shopping",
+        "rate": "1.5% cashback",
+        "cap": "No cap"
+      },
+      {
+        "category": "Most other domestic spends",
+        "rate": "1.5% cashback",
+        "cap": "No cap"
+      }
+    ],
+    "rewardExclusions": [
+      "International spends",
+      "Fuel",
+      "Wallet loads",
+      "Rent and property management",
+      "Insurance",
+      "Education and government payments",
+      "Jewellery and antiques",
+      "Hospitals",
+      "Local bus and metro transport",
+      "Tolls",
+      "Business-to-business merchants",
+      "Wholesale clubs",
+      "Gambling",
+      "Charity",
+      "Money transfers, financial institutions and crypto",
+      "Securities brokers",
+      "Collection agencies",
+      "Cash withdrawals"
+    ],
+    "pointValue": "Not a points card; cashback is paid in rupees",
+    "redemption": "Credited to the card within 45 days of the statement date",
+    "loungeDomestic": "2 visits a year, max 1 every 6 months",
+    "loungeInternational": "1 visit a year",
+    "fuelWaiver": null,
+    "forexMarkup": "1.99%",
+    "interestRate": "3.75% a month (45% a year)",
+    "eligibility": "Indian resident; salaried aged 18 to 65 earning ₹6 lakh+ a year, or self-employed aged 25 to 65 earning ₹12 lakh+; must live in one of HSBC's listed cities",
+    "otherBenefits": [
+      "Visa Infinite offers on hotels, car rental and dining",
+      "The Live+ Reserve restaurant programme",
+      "Buy-one-get-one movie ticket offers on District and BookMyShow",
+      "1GB global eSIM once a year",
+      "₹250 cashback on contactless fuel purchases with ₹10,000 spend a quarter",
+      "₹1 lakh lost card cover"
+    ],
+    "recentChanges": [
+      {
+        "date": "2026-09-01",
+        "change": "One free international lounge visit a year added"
+      },
+      {
+        "date": "2026-08-01",
+        "change": "The Live+ Reserve dining programme started"
+      },
+      {
+        "date": "2026-07-26",
+        "change": "10% cashback extended to shopping and utilities; monthly cap raised from ₹1,000 to ₹1,200"
+      },
+      {
+        "date": "2026-07-26",
+        "change": "Forex markup cut from 3.5% to 1.99%; 1.5% cashback on international spends ended"
+      },
+      {
+        "date": "2026-07-26",
+        "change": "Domestic lounge visits cut from 4 to 2 a year; hospital and local transport spends stopped earning"
+      }
+    ],
+    "officialUrl": "https://www.hsbc.bank.in/credit-cards/products/live-plus/",
+    "sources": [
+      "https://www.hsbc.bank.in/credit-cards/products/live-plus/",
+      "https://www.hsbc.co.in/content/dam/hsbc/in/documents/credit-cards/live-plus-credit-card-services-guide.pdf",
+      "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/live-plus-welcome-cashback.pdf",
+      "https://blog.monzy.co/credit-card-news/hsbc-live-plus-mcc-code-revision-cashback-benefits/"
+    ],
+    "unverified": [
+      "recentChanges: the values before 26 July 2026 (₹1,000 cap, 3.5% markup, 4 lounge visits, hospitals and transport earning) and that date for the 10%, lounge and exclusion changes come from monzy.co; HSBC confirms the current terms and the 26 July date for ending international cashback",
+      "fuelWaiver: no surcharge waiver found in HSBC's page or service guide",
+      "otherBenefits: end dates of the movie, fuel cashback and voucher offers were not checked",
+      "welcomeBenefit: whether the ₹1,000 offer continues after 31 December 2026 is not announced"
+    ]
+  }
+]
