@@ -1,0 +1,541 @@
+[
+ {
+  "slug": "flipkart-sbi",
+  "name": "Flipkart SBI Credit Card",
+  "bank": "SBI Card",
+  "network": [
+   "Visa",
+   "Mastercard"
+  ],
+  "status": "open",
+  "joiningFee": 500,
+  "annualFee": 500,
+  "feeWaiver": "Renewal fee reversed on ₹3.5 lakh spend in the previous year",
+  "welcomeBenefit": "₹250 Flipkart gift card after the fee is paid, plus an offer worth up to ₹1,000 on the first Flipkart purchase (terms apply)",
+  "rewards": [
+   {
+    "category": "Myntra",
+    "rate": "7.5% cashback",
+    "cap": "₹4,000 per quarter"
+   },
+   {
+    "category": "Flipkart, Shopsy and Flipkart Travel",
+    "rate": "5% cashback",
+    "cap": "₹4,000 per quarter"
+   },
+   {
+    "category": "Cleartrip",
+    "rate": "5% cashback",
+    "cap": "₹4,000 per quarter"
+   },
+   {
+    "category": "Preferred merchants (list set by SBI Card)",
+    "rate": "4% cashback",
+    "cap": "₹4,000 per quarter"
+   },
+   {
+    "category": "Other eligible spends",
+    "rate": "1% cashback",
+    "cap": "No cap"
+   }
+  ],
+  "rewardExclusions": [
+   "Fuel",
+   "Wallet loads",
+   "Rent and property management",
+   "Jewellery",
+   "School and education services",
+   "Insurance",
+   "Government payments",
+   "Gaming",
+   "Gift and prepaid cards",
+   "EMI and Flexipay",
+   "Cash advances",
+   "Transactions under ₹100"
+  ],
+  "pointValue": "Direct cashback, no points",
+  "redemption": "Credited automatically to the card account, two working days after the statement",
+  "loungeDomestic": null,
+  "loungeInternational": null,
+  "fuelWaiver": "1% surcharge waiver on ₹500 to ₹4,000 transactions, up to ₹400 per statement cycle",
+  "forexMarkup": "3.5%",
+  "interestRate": "Up to 3.75% a month (45% a year)",
+  "eligibility": "SBI Card does not publish an income figure for this card. You must live in a location it serves.",
+  "otherBenefits": [
+   "12% off on Cleartrip, under a separate offer with its own terms",
+   "Free add-on cards",
+   "Cashback is rounded down on each transaction"
+  ],
+  "recentChanges": [
+   {
+    "date": "2026-12-01",
+    "change": "All SBI cards: 1% fee on total fuel spend if it passes ₹50,000 in a billing cycle, and 1% on each transport payment above ₹30,000"
+   },
+   {
+    "date": "2026-05-01",
+    "change": "All SBI cards: late fee is ₹100 on dues over ₹100 up to ₹500, and ₹500 on dues over ₹500 up to ₹1,000"
+   },
+   {
+    "date": "2025-11-01",
+    "change": "All SBI cards: 1% fee on education payments through third-party apps and on wallet loads above ₹1,000"
+   }
+  ],
+  "officialUrl": "https://www.sbicard.com/en/personal/credit-cards/flipkart-sbi-card.html",
+  "sources": [
+   "https://www.sbicard.com/en/personal/credit-cards/flipkart-sbi-card.html",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/cards/Flipkart-SBI-CreditCard-TandC-Booklet.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/cards/Preferred-Partner.pdf",
+   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/mitc-english.pdf",
+   "https://www.sbicard.com/en/customer-notices.page"
+  ],
+  "unverified": [
+   "names of the 4% preferred merchants: SBI Card's list PDF had no readable names",
+   "utilities: not named in the booklet's exclusion list, so treated as earning 1%",
+   "fuel waiver floor: the product page says ₹500, the booklet gives only the ₹4,000 upper limit",
+   "general SBI Card changes are the same notices used for our other SBI cards"
+  ]
+ },
+ {
+  "slug": "kiwi",
+  "name": "Kiwi RuPay Credit Card",
+  "bank": "Kiwi",
+  "network": [
+   "RuPay"
+  ],
+  "status": "open",
+  "joiningFee": 0,
+  "annualFee": 0,
+  "feeWaiver": "Not needed: no joining or annual fee",
+  "welcomeBenefit": "No fixed welcome gift; Kiwi runs short offers that change each month",
+  "rewards": [
+   {
+    "category": "UPI scan and pay in the Kiwi app",
+    "rate": "1.5% cashback (6 Kiwis per ₹100)",
+    "cap": "All cashback in a month stops at 1% of your credit limit"
+   },
+   {
+    "category": "Online payments through the Kiwi app",
+    "rate": "0.5% cashback (2 Kiwis per ₹100)",
+    "cap": "Within the same monthly limit"
+   },
+   {
+    "category": "Scan and pay with the paid Neon membership",
+    "rate": "2% cashback",
+    "cap": "Within the same monthly limit"
+   },
+   {
+    "category": "Neon yearly milestones",
+    "rate": "3%, 4% or 5% on eligible spends of ₹50,000, ₹1 lakh or ₹1.5 lakh",
+    "cap": "Outside the monthly limit; cashback already earned is deducted"
+   }
+  ],
+  "rewardExclusions": [
+   "Fuel",
+   "Rent",
+   "Utilities, telecom and cable",
+   "Insurance",
+   "Education",
+   "Government and tax payments",
+   "Jewellery",
+   "Gift cards",
+   "Wallet loads and financial institutions",
+   "Tolls and bridge fees",
+   "Vehicle dealers, rentals and repairs"
+  ],
+  "pointValue": "1 Kiwi = ₹0.25",
+  "redemption": "Redeem to your linked bank account in the Kiwi app, in multiples of 500 Kiwis (₹125)",
+  "loungeDomestic": "None on the free card. Neon members get 1 visit at each milestone: ₹50,000, ₹1 lakh and ₹1.5 lakh in a year",
+  "loungeInternational": null,
+  "fuelWaiver": null,
+  "forexMarkup": null,
+  "interestRate": "Set by the bank that issues your card",
+  "eligibility": "Kiwi does not publish an income figure. The bank that issues the card decides.",
+  "otherBenefits": [
+   "Kiwi Neon membership: ₹999 plus GST a year, offered to selected users",
+   "Issued by one of Kiwi's partner banks: YES BANK, AU Small Finance Bank, Punjab National Bank or IndusInd Bank",
+   "Virtual card used through the Kiwi app"
+  ],
+  "recentChanges": [
+   {
+    "date": "2026-09-06",
+    "change": "Older Axis Bank KWIK cards from the Kiwi app moved to surprise rewards only, up to 400 Kiwis (₹100) a month"
+   },
+   {
+    "date": "2026-06-29",
+    "change": "Kiwi Boost, a paid add-on, launched"
+   },
+   {
+    "date": "2025-06-01",
+    "change": "Kiwis are counted only on full multiples of ₹100"
+   },
+   {
+    "date": "2025-02-01",
+    "change": "Neon became a paid membership at ₹999 plus GST a year"
+   }
+  ],
+  "officialUrl": "https://gokiwi.in/cards/",
+  "sources": [
+   "https://gokiwi.in/cards/",
+   "https://gokiwi.in/rewards-policy_v2/",
+   "https://gokiwi.in/neon/neon2/",
+   "https://gokiwi.in/cards/yesbank/",
+   "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf"
+  ],
+  "unverified": [
+   "forexMarkup, interestRate and fuelWaiver: these depend on the issuing bank",
+   "rewards the issuing bank may add for payments made outside the Kiwi app",
+   "joining and annual fee: Kiwi's home page says lifetime free with no annual fee; IndusInd's fee table confirms nil for its version"
+  ]
+ },
+ {
+  "slug": "axis-neo",
+  "name": "Axis Bank Neo Credit Card",
+  "bank": "Axis Bank",
+  "network": [
+   "Visa",
+   "RuPay"
+  ],
+  "status": "open",
+  "joiningFee": 250,
+  "annualFee": 250,
+  "feeWaiver": "No spending waiver listed. Axis gives the card free for life through selected application links",
+  "welcomeBenefit": "100% cashback up to ₹300 on the first utility bill, if paid within 30 days of the card being issued",
+  "rewards": [
+   {
+    "category": "Eligible spends",
+    "rate": "1 EDGE REWARD point per ₹200",
+    "cap": "None stated"
+   },
+   {
+    "category": "Zomato, code AXISNEO, orders of ₹499 or more",
+    "rate": "₹120 off",
+    "cap": "Twice a month"
+   },
+   {
+    "category": "Blinkit, code AXISNEO, orders of ₹750 or more",
+    "rate": "10% off",
+    "cap": "₹250 off, once a month"
+   },
+   {
+    "category": "Recharge, broadband and DTH on Paytm, ₹299 or more",
+    "rate": "5% off",
+    "cap": "₹150 off, once a month"
+   },
+   {
+    "category": "BookMyShow",
+    "rate": "10% off",
+    "cap": "₹100 a month, after ₹25,000 spend in the last 3 calendar months"
+   }
+  ],
+  "rewardExclusions": [
+   "Utilities and telecom",
+   "Education",
+   "Rent",
+   "Wallet loads",
+   "Government payments",
+   "Insurance",
+   "Fuel",
+   "Gift cards",
+   "Tolls, bridge and road fees"
+  ],
+  "pointValue": "About ₹0.20 a point, the value Axis uses for its points on other cards",
+  "redemption": "Redeem in the EDGE REWARDS catalogue; Axis charges a redemption fee",
+  "loungeDomestic": null,
+  "loungeInternational": null,
+  "fuelWaiver": null,
+  "forexMarkup": "3.5%",
+  "interestRate": "3.75% per month (55.55% a year)",
+  "eligibility": "Age 18 to 70, resident in India or a non-resident Indian. No minimum income is stated",
+  "otherBenefits": [
+   "Cleartrip: 7% off flights up to ₹2,000 and 18% off hotels up to ₹4,000, once each a month",
+   "EMI conversion on purchases above ₹1,500",
+   "1% fee on rent payments, and on education payments made through third-party apps",
+   "1% fee when statement-cycle spend reaches ₹25,000 on utilities, ₹10,000 on wallet loads, ₹50,000 on fuel or ₹10,000 on online skill gaming"
+  ],
+  "recentChanges": [
+   {
+    "date": "2025-07-01",
+    "change": "Smallest Zomato order for the ₹120 discount raised from ₹200 to ₹499"
+   },
+   {
+    "date": "2025-06-20",
+    "change": "Excluded spends now identified by spend category instead of merchant code"
+   },
+   {
+    "date": "2025-10-01",
+    "change": "Unused points can be forfeited 30 days after the card is closed, or if the minimum due is unpaid for over 90 days"
+   },
+   {
+    "date": "2026-08-28",
+    "change": "Dynamic currency conversion markup is now 3.5%; late fee is ₹1,300 for dues above ₹50,000"
+   }
+  ],
+  "officialUrl": "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
+  "sources": [
+   "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
+   "https://www.axis.bank.in/cards/credit-card",
+   "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-neo-credit-card.pdf?sfvrsn=754f8791_4",
+   "https://www.axis.bank.in/docs/default-source/default-document-library/zomato-offer-neo-credit-card.pdf?sfvrsn=b70d682e_2",
+   "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-neo-power-of-10.pdf?sfvrsn=1efafb6e_5",
+   "https://www.axis.bank.in/docs/default-source/default-document-library/paytm-offer-neo-credit-card.pdf?sfvrsn=af81c722_1"
+  ],
+  "unverified": [
+   "pointValue: worked out from Axis's own value chart for My Zone and its Select card page (10,000 points = ₹2,000)",
+   "annualFee: the page shows the first year as nil and ₹250 from the second year, plus a ₹250 joining fee; some Axis pages list both as nil",
+   "Zomato and Paytm offers do not work when paying by UPI with the RuPay version"
+  ]
+ },
+ {
+  "slug": "axis-my-zone",
+  "name": "Axis Bank My Zone Credit Card",
+  "bank": "Axis Bank",
+  "network": [
+   "Visa",
+   "RuPay"
+  ],
+  "status": "open",
+  "joiningFee": 0,
+  "annualFee": 0,
+  "feeWaiver": "Not needed on the Visa card, which Axis calls lifetime free for a limited period",
+  "welcomeBenefit": "SonyLIV Premium for a year after a first purchase within 30 days",
+  "rewards": [
+   {
+    "category": "Eligible spends",
+    "rate": "4 EDGE REWARD points per ₹200",
+    "cap": "None stated"
+   },
+   {
+    "category": "District movie tickets, code AXIS200",
+    "rate": "Second ticket free",
+    "cap": "₹200 off, once a month, after ₹25,000 spend in the last 3 calendar months"
+   },
+   {
+    "category": "Swiggy, code AXIS120, orders of ₹500 or more",
+    "rate": "₹120 off",
+    "cap": "Twice a month"
+   },
+   {
+    "category": "Yearly milestone",
+    "rate": "1,000 points on ₹1.5 lakh spend",
+    "cap": "Once a card year"
+   }
+  ],
+  "rewardExclusions": [
+   "Movies",
+   "Fuel",
+   "Insurance",
+   "Wallet loads",
+   "Rent",
+   "Utilities",
+   "Education",
+   "Government payments",
+   "EMI transactions",
+   "Jewellery",
+   "Gift cards",
+   "Tolls, bridge and road fees"
+  ],
+  "pointValue": "About ₹0.20 a point, worked out from Axis's value chart for this card",
+  "redemption": "Redeem in the EDGE REWARDS catalogue; Axis charges a redemption fee",
+  "loungeDomestic": "1 visit a quarter at selected airports, if you spent ₹50,000 in the previous 3 months",
+  "loungeInternational": null,
+  "fuelWaiver": "1% surcharge waiver on ₹400 to ₹4,000 transactions, up to ₹400 per statement cycle",
+  "forexMarkup": "3.5%",
+  "interestRate": "3.75% per month (55.55% a year)",
+  "eligibility": "Age 18 to 70, resident in India or a non-resident Indian. No minimum income is stated",
+  "otherBenefits": [
+   "Cleartrip: 7% off flights up to ₹2,000 and 18% off hotels up to ₹4,000, once each a month",
+   "EMI conversion on purchases above ₹1,500",
+   "1% fee on rent payments, and on education payments made through third-party apps",
+   "1% fee when statement-cycle spend reaches ₹25,000 on utilities, ₹10,000 on wallet loads, ₹50,000 on fuel or ₹10,000 on online skill gaming"
+  ],
+  "recentChanges": [
+   {
+    "date": "2026-11-01",
+    "change": "The free second movie ticket on District now needs ₹25,000 spend in the previous 3 months"
+   },
+   {
+    "date": "2026-04-01",
+    "change": "SonyLIV renewal for spending ₹1.5 lakh ended and was replaced by 1,000 points"
+   },
+   {
+    "date": "2025-10-01",
+    "change": "Unused points can be forfeited 30 days after the card is closed, or if the minimum due is unpaid for over 90 days"
+   },
+   {
+    "date": "2026-08-28",
+    "change": "Dynamic currency conversion markup is now 3.5%; late fee is ₹1,300 for dues above ₹50,000"
+   }
+  ],
+  "officialUrl": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
+  "sources": [
+   "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card",
+   "https://www.axis.bank.in/cards/credit-card/airport-lounge-access-credit-card",
+   "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-myzone-credit-card.pdf?sfvrsn=6b8ed8a4_20",
+   "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-myzone-cc-bogo-free-district-offer.pdf?sfvrsn=682852de_1",
+   "https://www.axis.bank.in/docs/default-source/default-document-library/axis-bank-airport-lounge-access-program.pdf?sfvrsn=843429b3_12"
+  ],
+  "unverified": [
+   "fees outside the Visa offer: Axis's page no longer shows them",
+   "network: Visa is named in the offer; the page also refers to paying by UPI, which points to a RuPay version",
+   "pointValue: the chart shows ₹600 of points on ₹1.5 lakh of spend"
+  ]
+ },
+ {
+  "slug": "icici-sapphiro",
+  "name": "ICICI Bank Sapphiro Credit Card",
+  "bank": "ICICI Bank",
+  "network": [],
+  "status": "open",
+  "joiningFee": 6500,
+  "annualFee": 3500,
+  "feeWaiver": "Next year's fee waived if you spend over ₹6 lakh in the year",
+  "welcomeBenefit": "Vouchers with a face value above ₹13,000: ₹5,000 Da Milano, ₹4,000 EaseMyTrip, ₹3,000 Tata CLiQ, ₹1,500 Croma, and 3 months of EazyDiner Prime",
+  "rewards": [
+   {
+    "category": "Spends in India",
+    "rate": "2 points per ₹100",
+    "cap": "Points on grocery and department stores only up to ₹40,000 of spend per statement cycle"
+   },
+   {
+    "category": "International spends",
+    "rate": "4 points per ₹100",
+    "cap": "None stated"
+   },
+   {
+    "category": "Utilities and insurance",
+    "rate": "1 point per ₹100",
+    "cap": "Points only up to ₹80,000 of spend per statement cycle in each category"
+   },
+   {
+    "category": "Yearly milestone",
+    "rate": "4,000 points at ₹4 lakh, then 2,000 per extra ₹1 lakh",
+    "cap": "20,000 points a card year"
+   }
+  ],
+  "rewardExclusions": [
+   "Fuel",
+   "Rent",
+   "Wallet loads"
+  ],
+  "pointValue": null,
+  "redemption": "Redeem on the ICICI Bank Rewards platform for vouchers, travel, products or statement credit",
+  "loungeDomestic": "4 visits a quarter if you spent ₹75,000 in the previous spends quarter (primary cardholder only)",
+  "loungeInternational": "2 visits a year (primary cardholder only)",
+  "fuelWaiver": "1% surcharge waiver on transactions of up to ₹4,000 at all pumps",
+  "forexMarkup": "3.5%",
+  "interestRate": "3.75% per month",
+  "eligibility": "Indian citizen over 21; salaried with ₹75,000 a month or self-employed with ₹9 lakh a year",
+  "otherBenefits": [
+   "BookMyShow: buy one get one, up to ₹500 off twice a month, if you spent ₹25,000 in the previous spends quarter",
+   "Golf: 1 round for each ₹50,000 spent in the previous month, up to 4 a month",
+   "Concierge service",
+   "RuPay version: ₹2 lakh personal accident cover",
+   "Add-on card fee is ₹199"
+  ],
+  "recentChanges": [
+   {
+    "date": "2026-12-11",
+    "change": "Priority Pass replacement now costs ₹300 plus GST; it was free"
+   },
+   {
+    "date": "2026-01-15",
+    "change": "New fees on ICICI cards: 2% on skill gaming, 1% on wallet loads of ₹5,000 or more, 1% on transport transactions above ₹50,000"
+   },
+   {
+    "date": "2025-01-01",
+    "change": "Domestic lounge visits need ₹75,000 spend in the previous quarter"
+   }
+  ],
+  "officialUrl": "https://www.icici.bank.in/personal-banking/cards/credit-card/sapphiro-card",
+  "sources": [
+   "https://www.icici.bank.in/personal-banking/cards/credit-card/sapphiro-card",
+   "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/mitc_cc.pdf",
+   "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/sapphiro-joining-gift-vouchers-terms1.pdf",
+   "https://www.icici.bank.in/personal-banking/cards/credit-card/upcoming-changes-features-and-charges"
+  ],
+  "unverified": [
+   "pointValue: ICICI publishes no rupee value; review sites say about ₹0.25 a point",
+   "network: only a RuPay version is named on the page",
+   "reward limits: the MITC table headings are read as spend limits per category"
+  ]
+ },
+ {
+  "slug": "indusind-tiger",
+  "name": "IndusInd Bank Tiger Credit Card",
+  "bank": "IndusInd Bank",
+  "network": [
+   "Visa"
+  ],
+  "status": "open",
+  "joiningFee": 0,
+  "annualFee": 0,
+  "feeWaiver": "Not needed: no joining or annual fee",
+  "welcomeBenefit": null,
+  "rewards": [
+   {
+    "category": "The first ₹1 lakh you spend in a card year",
+    "rate": "1 point per ₹100",
+    "cap": "Points in a year stop at your credit limit"
+   },
+   {
+    "category": "From ₹1 lakh to ₹2.5 lakh",
+    "rate": "2 points per ₹100",
+    "cap": "Same yearly limit"
+   },
+   {
+    "category": "From ₹2.5 lakh to ₹5 lakh",
+    "rate": "4 points per ₹100",
+    "cap": "Same yearly limit"
+   },
+   {
+    "category": "Above ₹5 lakh",
+    "rate": "6 points per ₹100",
+    "cap": "Same yearly limit"
+   }
+  ],
+  "rewardExclusions": [
+   "Fuel (no points at all)",
+   "Utilities, insurance, government, education, real estate and rent (basic 1 point only, never the higher rates)"
+  ],
+  "pointValue": "1 point = ₹0.40 as cash credit",
+  "redemption": "Redeem on IndusMoments. Cash credit costs ₹149 each time and is limited to 5,000 points a month; other redemptions cost ₹100. 4 points = 1 KrisFlyer mile",
+  "loungeDomestic": "2 visits a quarter",
+  "loungeInternational": "2 visits a year outside India with Priority Pass",
+  "fuelWaiver": "1% surcharge waiver on ₹400 to ₹4,000 transactions",
+  "forexMarkup": "1.5% plus GST",
+  "interestRate": "3.5% a month (42% a year)",
+  "eligibility": "IndusInd does not publish an income figure for this card",
+  "otherBenefits": [
+   "One movie ticket of up to ₹500 on BookMyShow every 6 months",
+   "One golf game or lesson a quarter",
+   "Concierge and roadside help",
+   "Priority Pass visits beyond the free ones cost up to US$35 each",
+   "1% fee plus GST on rent, and on utilities above ₹25,000, wallet loads above ₹20,000 or fuel above ₹50,000 in a statement cycle"
+  ],
+  "recentChanges": [
+   {
+    "date": "2026-06-15",
+    "change": "Dynamic currency conversion fee raised from 1% to 2% plus GST"
+   },
+   {
+    "date": "2026-06-15",
+    "change": "Late payment charges raised: for example, ₹500 on dues of ₹501 to ₹1,000, up from ₹350"
+   },
+   {
+    "date": "2025-04-01",
+    "change": "Fee for redeeming points as cash set at ₹149"
+   }
+  ],
+  "officialUrl": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/tiger-credit-card.html",
+  "sources": [
+   "https://www.indusind.bank.in/in/en/personal/cards/credit-card/tiger-credit-card.html",
+   "https://www.indusind.bank.in/content/dam/indusind-corporate/credit-cards/MITC_Premium.pdf",
+   "https://www.bajajcapital.com/tigercreditcard"
+  ],
+  "unverified": [
+   "eligibility: no income or age rule found on the bank's page",
+   "welcomeBenefit: none listed",
+   "how strictly the yearly points limit is applied"
+  ]
+ }
+]

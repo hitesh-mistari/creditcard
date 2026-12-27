@@ -1,7 +1,14 @@
 {
-  "name": "CardBahi",
-  "url": "https://cardbahi.com",
+  "name": "CreditAdvisor",
+  "url": "https://creditadvisor.co.in",
   "checked": "2026-12-27",
   "email": "",
-  "operator": ""
+  "operator": "",
+  "updated": "2026-12-28",
+  "author": {
+    "name": "Ravi Patil",
+    "role": "Credit card reviewer",
+    "bio": "Ravi Patil reviews credit cards for CreditAdvisor, with one question in mind: what is left in your pocket after the fee, the caps and the fine print.",
+    "photo": "/people/ravi-patil.webp"
+  }
 }

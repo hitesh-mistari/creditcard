@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 600" role="img" aria-label="CreditAdvisor mascot, a confident credit card with folded arms">
+<style>
+@media (prefers-reduced-motion:no-preference){
+.eyes{transform-origin:213px 172px;animation:blink 5.200s infinite}
+.brow{animation:brow 7s infinite}
+.tap{transform-origin:264px 560px;animation:tap 6s infinite}}
+@keyframes blink{0%,94%,100%{transform:none}96.500%{transform:scaleY(.06)}}
+@keyframes brow{0%,58%,74%,100%{transform:none}62%,70%{transform:translateY(-10px)}}
+@keyframes tap{0%,30%,36%,42%,48%,100%{transform:none}33%,39%,45%{transform:rotate(-9deg)}}
+</style><defs>
+<linearGradient id="mb" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#6f95ff"/><stop offset=".42" stop-color="#2f5ff0"/><stop offset="1" stop-color="#1a3cb4"/></linearGradient>
+<linearGradient id="me" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2548c4"/><stop offset="1" stop-color="#0f2576"/></linearGradient>
+<linearGradient id="ma" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8fb0ff"/><stop offset=".5" stop-color="#4a78fa"/><stop offset="1" stop-color="#2a55dc"/></linearGradient>
+<linearGradient id="ml" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#3f6ef6"/><stop offset=".4" stop-color="#7d9fff"/><stop offset="1" stop-color="#2146bf"/></linearGradient>
+<linearGradient id="ms" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4b505e"/><stop offset=".45" stop-color="#1d2028"/><stop offset="1" stop-color="#0d0f14"/></linearGradient>
+<linearGradient id="mc" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe6a6"/><stop offset="1" stop-color="#dc9a2b"/></linearGradient>
+<radialGradient id="mg"><stop stop-color="#0b1020" stop-opacity=".3"/><stop offset="1" stop-color="#0b1020" stop-opacity="0"/></radialGradient>
+<clipPath id="mk"><rect x="106" y="40" width="214" height="318" rx="30"/></clipPath>
+<clipPath id="e1"><ellipse cx="174" cy="165" rx="21.500" ry="24.500"/></clipPath><clipPath id="e2"><ellipse cx="253" cy="163" rx="21.500" ry="24.500"/></clipPath></defs>
+<ellipse cx="212" cy="566" rx="178" ry="20" fill="url(#mg)"/>
+<!-- legs -->
+<g fill="none" stroke="url(#ml)" stroke-width="27" stroke-linecap="round"><path d="M171 350C168 410 158 460 146 520.100"/><path d="M251 350C256 410 268 460 280 520.100"/></g>
+<!-- shoes -->
+<path d="M168 516c6 14 8 30 4 43-1 5-5 7-10 7H64c-9 0-14-6-13-15 3-25 34-31 58-39 12-4 20-10 30-13 13-3 24 5 29 17z" fill="url(#ms)"/><path d="M52 554h121c-1 8-4 12-11 12H64c-8 0-12-5-12-12z" fill="#e9ecf4"/><path d="M76 535c14-9 31-11 45-18" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/>
+<g class="tap"><path d="M258 516c-6 14-8 30-4 43 1 5 5 7 10 7h98c9 0 14-6 13-15-3-25-34-31-58-39-12-4-20-10-30-13-13-3-24 5-29 17z" fill="url(#ms)"/><path d="M374 554H253c1 8 4 12 11 12h98c8 0 12-5 12-12z" fill="#e9ecf4"/><path d="M300 514c12 7 28 11 43 18" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/></g>
+<g transform="rotate(-3 210 220)">
+<!-- arms start behind the card, then cross in front -->
+<g fill="none" stroke-linecap="round"><path d="M306 240C350 246 354 284 330 300 306 316 232 298 152 264" stroke="#1a3cb4" stroke-width="37"/><path d="M306 240C350 246 354 284 330 300 306 316 232 298 152 264" stroke="url(#ma)" stroke-width="31"/><path d="M118 244C66 250 64 290 88 306 116 324 196 308 262 270" stroke="#1a3cb4" stroke-width="38"/><path d="M118 244C66 250 64 290 88 306 116 324 196 308 262 270" stroke="url(#ma)" stroke-width="32"/></g>
+<!-- card body with a thin edge -->
+<rect x="95" y="46" width="214" height="318" rx="30" fill="url(#me)"/><rect x="106" y="40" width="214" height="318" rx="30" fill="url(#mb)"/>
+<g clip-path="url(#mk)"><path d="M106 40h120L150 358h-44z" fill="#fff" opacity=".1"/><path d="M106 324h214v34H106z" fill="#0b1a55" opacity=".25"/></g>
+<rect x="107.500" y="41.500" width="211" height="315" rx="28.500" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+<!-- chip and tap mark -->
+<rect x="130" y="64" width="42" height="32" rx="7" fill="url(#mc)"/><path d="M130 76h13v9h-13M172 76h-13v9h13M143 64v32M159 64v32" fill="none" stroke="#a46a12" stroke-width="1.800"/>
+<g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".9"><path d="M272 73q5 7 0 14M281 68q9 12 0 24M290 63q13 17 0 34"/></g>
+<!-- face -->
+<path d="M150 134q18-13 39-6" fill="none" stroke="#0b1736" stroke-width="8" stroke-linecap="round"/><path class="brow" d="M236 119q22-12 41 5" fill="none" stroke="#0b1736" stroke-width="8" stroke-linecap="round"/>
+<g class="eyes"><ellipse cx="174" cy="165" rx="21" ry="24" fill="#fff"/><ellipse cx="253" cy="163" rx="21" ry="24" fill="#fff"/>
+<circle cx="180" cy="167" r="12" fill="#0b1736"/><circle cx="259" cy="165" r="12" fill="#0b1736"/><circle cx="184.500" cy="162" r="4" fill="#fff"/><circle cx="263.500" cy="160" r="4" fill="#fff"/>
+<g clip-path="url(#e1)"><path d="M150 136h48v23q-24-10-48 0z" fill="#2450d6"/><path d="M150 159q24-10 48 0" fill="none" stroke="#14308f" stroke-width="3.500"/></g><g clip-path="url(#e2)"><path d="M229 134h48v24q-24-11-48-2z" fill="#2450d6"/><path d="M229 156q24-9 48 2" fill="none" stroke="#14308f" stroke-width="3.500"/></g>
+</g><path d="M184 211q34 21 66-7" fill="none" stroke="#0b1736" stroke-width="7.500" stroke-linecap="round"/><path d="M246 197q7 4 9 11" fill="none" stroke="#0b1736" stroke-width="5" stroke-linecap="round"/>
+<!-- folded arms -->
+<ellipse cx="212" cy="318" rx="112" ry="22" fill="#07123f" opacity=".32"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path pathLength="100" stroke-linecap="butt" stroke-dasharray="0 24 100" d="M306 240C350 246 354 284 330 300 306 316 232 298 152 264" stroke="#1a3cb4" stroke-width="37"/><path pathLength="100" stroke-linecap="butt" stroke-dasharray="0 24 100" d="M306 240C350 246 354 284 330 300 306 316 232 298 152 264" stroke="url(#ma)" stroke-width="31"/>
+</g>
+<!-- far hand resting on the near arm -->
+<path d="M166 258c-16-6-34-3-42 8-7 10-3 22 8 28 13 7 32 6 44-2z" fill="#5f88fb" stroke="#1a3cb4" stroke-width="3"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path pathLength="100" stroke-linecap="butt" stroke-dasharray="0 24 100" d="M118 244C66 250 64 290 88 306 116 324 196 308 262 270" stroke="#1a3cb4" stroke-width="38"/><path pathLength="100" stroke-linecap="butt" stroke-dasharray="0 24 100" d="M118 244C66 250 64 290 88 306 116 324 196 308 262 270" stroke="url(#ma)" stroke-width="32"/>
+<path d="M88 256C74 266 73 280 82 291" stroke="#fff" stroke-opacity=".45" stroke-width="6"/><path d="M130 302C166 300 206 288 240 271" stroke="#fff" stroke-opacity=".35" stroke-width="5"/>
+</g>
+<!-- near hand over the far arm -->
+<g stroke="#1a3cb4" stroke-width="3" fill="#7298ff"><path d="M250 252c16-12 38-14 50-4 5 4 5 11 0 14 6 2 8 9 3 14 4 4 3 11-3 13 1 6-4 10-11 9-18 1-35-4-43-16z"/><path d="M299 262l-20 4M303 276l-21 2M299 289l-19-2" fill="none" stroke-linecap="round"/></g>
+</g></svg>

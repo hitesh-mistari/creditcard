@@ -1,0 +1,142 @@
+{
+ "airtel-axis": {
+  "w": 640,
+  "h": 403,
+  "from": "https://www.axis.bank.in/images/default-source/creditcard/webp/airtel.webp"
+ },
+ "amazon-pay-icici": {
+  "w": 613,
+  "h": 387,
+  "from": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/cards/amazon/amazon-card-banner.webp"
+ },
+ "axis-horizon": {
+  "w": 640,
+  "h": 403,
+  "from": "https://www.axis.bank.in/images/default-source/l4-banner/credit-card/horizon-credit-card-travel-1366x400.jpg"
+ },
+ "bpcl-sbi-octane": {
+  "w": 640,
+  "h": 407,
+  "from": "https://www.sbicard.com/static-resources/img/card-face/front/horizontal/bpcl-octane-sbi-card.png"
+ },
+ "flipkart-axis": {
+  "w": 640,
+  "h": 402,
+  "from": "https://www.axis.bank.in/images/default-source/creditcard/webp/flipkart.webp"
+ },
+ "hdfc-infinia-metal": {
+  "w": 502,
+  "h": 319,
+  "from": "https://s7ap1.scene7.com/is/image/hdfcbankPWS/infinia-credit-card"
+ },
+ "hdfc-millennia": {
+  "w": 638,
+  "h": 402,
+  "from": "https://s7ap1.scene7.com/is/image/hdfcbankPWS/millennia-credit-card"
+ },
+ "hdfc-regalia-gold": {
+  "w": 502,
+  "h": 319,
+  "from": "https://s7ap1.scene7.com/is/image/hdfcbankPWS/regalia-gold-credit-card"
+ },
+ "hpcl-icici-super-saver": {
+  "w": 561,
+  "h": 355,
+  "from": "https://www.icici.bank.in/content/dam/icicibank-revamp/credit-card/desktop/hpcl-supersaver.webp"
+ },
+ "hsbc-live-plus": {
+  "w": 761,
+  "h": 480,
+  "from": "https://www.hsbc.bank.in/content/dam/hsbc/in/images/16-9/21398-live-plus-visa-infinite-2000X1125.jpg"
+ },
+ "icici-coral": {
+  "w": 640,
+  "h": 404,
+  "from": "https://www.icici.bank.in/content/dam/icicibank-revamp/credit-card/pdp/coral.webp"
+ },
+ "idfc-first-select": {
+  "w": 576,
+  "h": 364,
+  "from": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/images/cc-landing-nobs/SELECT-2x-credit-card-image-updated.webp"
+ },
+ "idfc-first-wealth": {
+  "w": 576,
+  "h": 364,
+  "from": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/images/cc-landing-nobs/WEALTH-2x-credit-card-image-updated.webp"
+ },
+ "indianoil-kotak": {
+  "w": 640,
+  "h": 404,
+  "from": "https://www.kotak.bank.in/content/dam/Kotak/herosliderbanner/indian-oil-cc-banner-d.jpg"
+ },
+ "ixigo-au": {
+  "w": 758,
+  "h": 480,
+  "from": "https://images.ixigo.com/image/upload/payments/49cecb44a4821d738f287341d712ba79-rbwxm.webp"
+ },
+ "sbi-cashback": {
+  "w": 640,
+  "h": 404,
+  "from": "https://www.sbicard.com/static-resources/img/card/card-face-assets/for-website/front/vertical/cashback-card-face-min.png"
+ },
+ "sbi-elite": {
+  "w": 640,
+  "h": 407,
+  "from": "https://www.sbicard.com/static-resources/img/card/card-face-assets/for-website/front/horizontal/elite-sbi-card.png"
+ },
+ "sbi-simplyclick": {
+  "w": 640,
+  "h": 407,
+  "from": "https://www.sbicard.com/static-resources/img/card/product-detail-assets/core-cards/simply-click/left-banner/simply-click-card-face.png"
+ },
+ "tata-neu-infinity-hdfc": {
+  "w": 640,
+  "h": 403,
+  "from": "https://s7ap1.scene7.com/is/image/hdfcbankPWS/Tata-Neu-Infinity1"
+ },
+ "flipkart-sbi": {
+  "w": 475,
+  "h": 300,
+  "from": "https://www.sbicard.com/static-resources/img/card/card-face-assets/for-website/front/vertical/flipkart-card-face-min.png"
+ },
+ "axis-neo": {
+  "w": 349,
+  "h": 221,
+  "from": "https://www.axis.bank.in/images/default-source/l4-banner/credit-card/neo-ltf-credit-card-banner-1366x400-w1.webp"
+ },
+ "axis-my-zone": {
+  "w": 279,
+  "h": 176,
+  "from": "https://www.axis.bank.in/images/default-source/l4-banner/credit-card/cleartrip-my-zone-credit-card-1366x400.jpg"
+ },
+ "icici-sapphiro": {
+  "w": 613,
+  "h": 387,
+  "from": "https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/cards/sapphiro-credit-card/sapphiro-desktop.webp"
+ },
+ "indusind-tiger": {
+  "w": 302,
+  "h": 192,
+  "from": "https://www.indusind.bank.in/content/dam/indusind-platform-images/banner-images/tiger-credit-card/Card-Tiger-CC.png"
+ },
+ "eternal-sbi": {
+  "w": 640,
+  "h": 404,
+  "from": "https://www.paisabazaar.com/sbi-bank/sbi-eternal-credit-card/"
+ },
+ "cheq-au": {
+  "w": 640,
+  "h": 396,
+  "from": "https://www.cardswala.com/card/cheq-au-credit-card"
+ },
+ "yes-novio": {
+  "w": 640,
+  "h": 404,
+  "from": "https://www.novio.in/"
+ },
+ "yes-pop-club": {
+  "w": 640,
+  "h": 404,
+  "from": "https://cardileaf.com/"
+ }
+}
